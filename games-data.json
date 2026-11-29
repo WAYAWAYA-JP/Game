@@ -174,6 +174,19 @@
     ],
     "review": [
       {
+        "title": "『GTA6』はひたすら寄り道しちゃう。『MONOMOON』は謎解きの質が高くてかなりすごいゲーム。『NOYAKI』体験版はアイデアが秀逸。今週のゲーミング",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "Now Gamingは毎週日曜日、各ライターがその週にプレイしたゲームについて、ゆるく書きちらすコーナーです。572回目です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/now-gaming/20261129-481564/",
+        "date": "2026-11-29",
+        "is_translated": false
+      },
+      {
         "title": "『アークナイツ：エンドフィールド』サービス開始10か月レビュー。まとめると、ストーリーは面白くなってきた、戦闘は楽しい、工業は問題あり",
         "platform": "AUTOMATON",
         "type": "review",
@@ -226,19 +239,6 @@
         "is_translated": true
       },
       {
-        "title": "Steam's 20th Best-Rated Game Ever Is a Free Stealth Sim You've Never Played",
-        "platform": "Polygon",
-        "type": "review",
-        "description": "The WereCleaner is the 20th highest rated game on Steam, but chances are you haven't played it. Oh, and it's also free.",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.polygon.com/werecleaner-steam-free-stealth-game/",
-        "date": "2026-11-28",
-        "is_translated": true
-      },
-      {
         "title": "\"Does changing where games run cross a legal line?\" Microsoft-owned Github ask in now-deleted post celebrating GTA 6's effect on PC port-focused PS5 emulator",
         "platform": "Rock Paper Shotgun",
         "type": "review",
@@ -274,19 +274,6 @@
         "discount": "",
         "deadline": "",
         "url": "https://www.rockpapershotgun.com/letter-from-the-editors-21-that-game-everyone-is-and-isnt-playing-and-how-we-report-on-ai",
-        "date": "2026-11-25",
-        "is_translated": true
-      },
-      {
-        "title": "Any official GTA 6 PC port’s ability to deliver a proper first person mode would be its biggest ace in the hole, so reckon I, a traitor",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "I’ve been playing GTA 6 on PS5. To be fair, I’ve made no secret of my plans to do just that if you’ve read any of our recent roundups of what everyone’s playing over the weeke",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/official-gta-6-pc-port-proper-first-person-mode-would-be-biggest-ace-in-the-hole",
         "date": "2026-11-25",
         "is_translated": true
       }
@@ -504,5 +491,5 @@
       }
     ]
   },
-  "last_updated": "2026-11-29T06:23:35.591796"
+  "last_updated": "2026-11-29T19:44:16.077818"
 }

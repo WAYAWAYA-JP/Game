@@ -11,7 +11,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-11-28"
+        "date": "2026-11-29"
       },
       {
         "title": "Bread and Fred - Epic Games 無料配布中",
@@ -23,7 +23,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-11-28"
+        "date": "2026-11-29"
       },
       {
         "title": "Eternal Threads - Epic Games 無料配布中",
@@ -35,7 +35,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-11-28"
+        "date": "2026-11-29"
       },
       {
         "title": "Luftrausers - Epic Games 無料配布中",
@@ -47,7 +47,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-11-28"
+        "date": "2026-11-29"
       },
       {
         "title": "TerraScape - Epic Games 無料配布中",
@@ -59,7 +59,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-11-28"
+        "date": "2026-11-29"
       }
     ],
     "bundle": [
@@ -73,7 +73,7 @@
         "discount": "",
         "deadline": "期間限定",
         "url": "https://www.humblebundle.com/bundles",
-        "date": "2026-11-28"
+        "date": "2026-11-29"
       },
       {
         "title": "Black Friday 2026",
@@ -85,7 +85,7 @@
         "discount": "",
         "deadline": "期間限定",
         "url": "https://itch.io/bundles",
-        "date": "2026-11-28"
+        "date": "2026-11-29"
       },
       {
         "title": "Creator Day & Black Friday 2026",
@@ -170,33 +170,22 @@
         "deadline": "期間限定",
         "url": "https://www.fanatical.com/",
         "date": "2026-11-16"
-      },
-      {
-        "title": "Humble Bundle Undergoes A Vibecoded-Looking Redesign, Forgets To Implement Full Account Security",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Humble Bundleのバンドル。",
-        "price": "バンドル価格",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "期間限定",
-        "url": "https://www.humblebundle.com/",
-        "date": "2026-11-15"
-      },
-      {
-        "title": "[Humble Bundle] New Biggest Graphics Bundle",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Humble Bundleのバンドル。",
-        "price": "バンドル価格",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "期間限定",
-        "url": "https://www.humblebundle.com/",
-        "date": "2026-11-15"
       }
     ],
     "review": [
+      {
+        "title": "『アークナイツ：エンドフィールド』サービス開始10か月レビュー。まとめると、ストーリーは面白くなってきた、戦闘は楽しい、工業は問題あり",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "『アークナイツ：エンドフィールド』がサービス開始から何を描いてきたのか、何をプレイヤーに遊ばせてきたのかを振り返る。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/columnjp/ake-20261129-481524/",
+        "date": "2026-11-29",
+        "is_translated": false
+      },
       {
         "title": "電動エルゴノミクスチェア「LiberNovo Omni Gen」は長時間ゲーマー/ライターを救うか、2ヶ月徹底使用レビュー [PR]",
         "platform": "doope!",
@@ -233,6 +222,19 @@
         "discount": "",
         "deadline": "",
         "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-410",
+        "date": "2026-11-28",
+        "is_translated": true
+      },
+      {
+        "title": "Steam's 20th Best-Rated Game Ever Is a Free Stealth Sim You've Never Played",
+        "platform": "Polygon",
+        "type": "review",
+        "description": "The WereCleaner is the 20th highest rated game on Steam, but chances are you haven't played it. Oh, and it's also free.",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.polygon.com/werecleaner-steam-free-stealth-game/",
         "date": "2026-11-28",
         "is_translated": true
       },
@@ -502,5 +504,5 @@
       }
     ]
   },
-  "last_updated": "2026-11-28T19:21:07.940797"
+  "last_updated": "2026-11-29T06:23:35.591796"
 }

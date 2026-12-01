@@ -11,7 +11,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-11-30"
+        "date": "2026-12-01"
       },
       {
         "title": "Bread and Fred - Epic Games 無料配布中",
@@ -23,7 +23,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-11-30"
+        "date": "2026-12-01"
       },
       {
         "title": "Eternal Threads - Epic Games 無料配布中",
@@ -35,7 +35,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-11-30"
+        "date": "2026-12-01"
       },
       {
         "title": "Luftrausers - Epic Games 無料配布中",
@@ -47,7 +47,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-11-30"
+        "date": "2026-12-01"
       },
       {
         "title": "TerraScape - Epic Games 無料配布中",
@@ -59,22 +59,10 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-11-30"
+        "date": "2026-12-01"
       }
     ],
     "bundle": [
-      {
-        "title": "Builders Blueprint Bundle",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Humble BundleでBuilders Blueprint Bundleが登場！複数のゲームがセットになった特別価格。期間限定のお得なバンドルです。",
-        "price": "お得価格",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "期間限定",
-        "url": "https://www.humblebundle.com/bundles",
-        "date": "2026-11-30"
-      },
       {
         "title": "Black Friday 2026",
         "platform": "Itch.io",
@@ -85,6 +73,18 @@
         "discount": "",
         "deadline": "期間限定",
         "url": "https://itch.io/bundles",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Builders Blueprint Bundle",
+        "platform": "Humble Bundle",
+        "type": "bundle",
+        "description": "Humble BundleでBuilders Blueprint Bundleが登場！複数のゲームがセットになった特別価格。期間限定のお得なバンドルです。",
+        "price": "お得価格",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "期間限定",
+        "url": "https://www.humblebundle.com/bundles",
         "date": "2026-11-30"
       },
       {
@@ -134,21 +134,48 @@
         "deadline": "期間限定",
         "url": "https://www.humblebundle.com/bundles",
         "date": "2026-11-18"
-      },
-      {
-        "title": "Movember Charity Bundle (2026) (10 for $8.99 - Get Fallen Aces / Terminator: Dark Fate - Defiance / Viscera Cleanup Detail / Tiny Terry's Turbo Trip / Aerial_Knight's We Never Yield / Blackthorn Arena: Reforged / Mark of the Deep / More)",
-        "platform": "Fanatical",
-        "type": "bundle",
-        "description": "Fanaticalのバンドル。",
-        "price": "バンドル価格",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "期間限定",
-        "url": "https://www.fanatical.com/",
-        "date": "2026-11-17"
       }
     ],
     "review": [
+      {
+        "title": "『カオスゼロナイトメア』初の協力プレイモード「コアブレイク」は友情と強欲がせめぎ合う“闇のゲーム”だった。運営の前田さんと遊んで、全滅寸前で救われた先行プレイ感想",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "『カオスゼロナイトメア』初のマルチプレイコンテンツ「連合作戦 – コアブレイク」の先行プレイ感想をお届けする。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/reportjp/20261130-481715/",
+        "date": "2026-11-30",
+        "is_translated": false
+      },
+      {
+        "title": "「Steamアワード」の影響で、インディーゲームのレビュー数が激増しているとの分析。“限定バッジ狙い”でこぞって投稿",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "Steam Indie XPの分析によると、「Steamアワード2026」のノミネート受付開始以降、インディーゲームのレビュー数が通常時と比較して6倍にまで増加しているようだ。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261130-481690/",
+        "date": "2026-11-30",
+        "is_translated": false
+      },
+      {
+        "title": "Warhammer 40,000: Dawn of War 4 review – The best RTS since StarCraft 2",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "King Art's four-way war is sublime.",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/",
+        "date": "2026-11-30",
+        "is_translated": true
+      },
       {
         "title": "I wouldn't hold my breath for The Elder Scrolls 6: Sentinel, but Todd Howard says, 'We are creating a lot of it at a really good clip, playing the game every day'",
         "platform": "PC Gamer",
@@ -159,6 +186,32 @@
         "discount": "",
         "deadline": "",
         "url": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/",
+        "date": "2026-11-30",
+        "is_translated": true
+      },
+      {
+        "title": "Warhammer 40,000: Dawn of War 4's campaign is a search for finesse in a strategy game of enveloping attrition",
+        "platform": "Rock Paper Shotgun",
+        "type": "review",
+        "description": "In his first impressions for Warhammer 40,000: Dawn of War 4, our Julian fretted that the game is essentially about amassing a \"bolter-blob\". That is, a colossal combined-arms force that barges indi",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-campaign-is-a-search-for-finesse-in-a-strategy-game-of-enveloping-attrition",
+        "date": "2026-11-30",
+        "is_translated": true
+      },
+      {
+        "title": "First Look at Henry Cavill's 'Voltron' Officially Reveals the Live-Action Sci-Fi Epic",
+        "platform": "Polygon",
+        "type": "review",
+        "description": "Prime Video's live-action Voltron movie starring Henry Cavill gets first images and a confirmed trailer release ahead of 2027 premiere.",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.polygon.com/henry-cavill-voltron-movie-first-images-trailer/",
         "date": "2026-11-30",
         "is_translated": true
       },
@@ -189,32 +242,6 @@
         "is_translated": false
       },
       {
-        "title": "電動エルゴノミクスチェア「LiberNovo Omni Gen」は長時間ゲーマー/ライターを救うか、2ヶ月徹底使用レビュー [PR]",
-        "platform": "doope!",
-        "type": "review",
-        "description": "のっけから自分の話で恐縮ですが、日々の制作仕事やdoope!の記事作成、次々と押し寄せるプレイ必須の新作・大作、日課となっているゲームのタスク消化、趣味のウォーハンマー/プラモデル作り、読書にドラマ、映画まで、気分的には […]",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/11173235.html",
-        "date": "2026-11-28",
-        "is_translated": false
-      },
-      {
-        "title": "Queen's Domain review: The finest metroidvania ever made",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "50 hours, four endings, and 52 achievements of pure videogames.",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/games/rpg/queens-domain-review/",
-        "date": "2026-11-28",
-        "is_translated": true
-      },
-      {
         "title": "What are we all playing this weekend?",
         "platform": "Rock Paper Shotgun",
         "type": "review",
@@ -238,32 +265,6 @@
         "deadline": "",
         "url": "https://www.rockpapershotgun.com/does-changing-where-games-run-cross-a-legal-line-microsoft-owned-github-ask-in-now-deleted-post-celebrating-gta-6s-effect-on-pc-port-focused-ps5-emulator",
         "date": "2026-11-27",
-        "is_translated": true
-      },
-      {
-        "title": "Company of Heroes 3: Operation Torch review - moments of barely held-together chaos squandered by mechanical scripting",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "After waiting three years for Relic to expand Company of Heroes 3's singleplayer, watching DLC after DLC focused on expanding the roster of units available in multiplayer matches, Operation Torch lo",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/company-of-heroes-3-operation-torch-review",
-        "date": "2026-11-25",
-        "is_translated": true
-      },
-      {
-        "title": "Letter from the Editor(s) #21: That game everyone is and isn't playing, and how we report on AI",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "Update, 26th Nov: Yesterday I posted a version of this article in which I, and other RPS staff, got a number of things badly, badly wrong. The purpose of this update is not to hide from the consequen",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/letter-from-the-editors-21-that-game-everyone-is-and-isnt-playing-and-how-we-report-on-ai",
-        "date": "2026-11-25",
         "is_translated": true
       }
     ],
@@ -480,5 +481,5 @@
       }
     ]
   },
-  "last_updated": "2026-11-30T07:02:55.665591"
+  "last_updated": "2026-12-01T00:41:10.665048"
 }

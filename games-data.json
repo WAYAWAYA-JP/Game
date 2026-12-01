@@ -26,30 +26,6 @@
         "date": "2026-12-01"
       },
       {
-        "title": "Eternal Threads - Epic Games 無料配布中",
-        "platform": "Epic Games",
-        "type": "free",
-        "description": "『Eternal Threads』は、時間を操作し、選択することで、結末を変えていく、シングルプレイでストーリー主体のパズルゲームです。",
-        "price": "無料",
-        "originalPrice": "¥1,980",
-        "discount": "100% OFF",
-        "deadline": "期間限定",
-        "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-01"
-      },
-      {
-        "title": "Luftrausers - Epic Games 無料配布中",
-        "platform": "Epic Games",
-        "type": "free",
-        "description": "The skies are aflame and the seas will overflow with wreckage in Vlambeer’s stylish arcade shooter LUFTRAUSERS! Take to the skies in customized fighter planes to battle battleships, submarines, and rival aces for glory, honor, and high scores.",
-        "price": "無料",
-        "originalPrice": "¥970",
-        "discount": "100% OFF",
-        "deadline": "期間限定",
-        "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-01"
-      },
-      {
         "title": "TerraScape - Epic Games 無料配布中",
         "platform": "Epic Games",
         "type": "free",
@@ -138,30 +114,82 @@
     ],
     "review": [
       {
-        "title": "『カオスゼロナイトメア』初の協力プレイモード「コアブレイク」は友情と強欲がせめぎ合う“闇のゲーム”だった。運営の前田さんと遊んで、全滅寸前で救われた先行プレイ感想",
+        "title": "フリュー新作『アスターコード』先行プレイ感想。ちゃんと難しい、「基礎」があるフリュー式正統派ソウルライク。しかし製品版へ向けて課題もあり",
         "platform": "AUTOMATON",
         "type": "review",
-        "description": "『カオスゼロナイトメア』初のマルチプレイコンテンツ「連合作戦 – コアブレイク」の先行プレイ感想をお届けする。",
+        "description": "フリューの新作アクションRPG『アスターコード』の先行プレイ感想をお届けする。",
         "price": "",
         "originalPrice": "",
         "discount": "",
         "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/20261130-481715/",
-        "date": "2026-11-30",
+        "url": "https://automaton-media.com/articles/reportjp/astercord-20261201-481786/",
+        "date": "2026-12-01",
         "is_translated": false
       },
       {
-        "title": "「Steamアワード」の影響で、インディーゲームのレビュー数が激増しているとの分析。“限定バッジ狙い”でこぞって投稿",
+        "title": "高評価“中二病の深層心理”推理ゲーム『さとり中二病相談室 -第二現実の翻訳者-』Nintendo Switch版正式発表。イタい言動から痛みの真相を探る共感ミステリー",
         "platform": "AUTOMATON",
         "type": "review",
-        "description": "Steam Indie XPの分析によると、「Steamアワード2026」のノミネート受付開始以降、インディーゲームのレビュー数が通常時と比較して6倍にまで増加しているようだ。",
+        "description": "株式会社ファインは12月1日、Shadow Gloveが手がける『さとり中二病相談室 -第二現実の翻訳者-』のNintendo Switch版を開発中であると発表した。",
         "price": "",
         "originalPrice": "",
         "discount": "",
         "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261130-481690/",
-        "date": "2026-11-30",
+        "url": "https://automaton-media.com/articles/newsjp/20261201-481915/",
+        "date": "2026-12-01",
         "is_translated": false
+      },
+      {
+        "title": "『進撃の巨人３』獣の巨人とも戦える体験版配信開始。8年ぶりの新作を一足お先に、キャラクリは製品版に引き継ぎ可能",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "コーエーテクモゲームスは12月1日、タクティカルハンティングアクションゲーム『進撃の巨人３』の体験版を配信した。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261201-481842/",
+        "date": "2026-12-01",
+        "is_translated": false
+      },
+      {
+        "title": "「ヴァイスシュヴァルツ」のデジタル版『ヴァイスシュヴァルツ オンライン』期間限定で体験版配信開始。『東方Project』『シャニマス』などのデッキでお試しできる",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "ブシロードは12月1日、オンライン対戦カードゲーム『ヴァイスシュヴァルツ オンライン』の体験版を配信した。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261201-481834/",
+        "date": "2026-12-01",
+        "is_translated": false
+      },
+      {
+        "title": "本格ドレス仕立て屋ゲーム「Dressmaker」に新たな生地やニューゲーム+を導入する次期アップデートの配信日が12月5日に決定",
+        "platform": "doope!",
+        "type": "review",
+        "description": "南アフリカのケープタウンで活動する（Broforceでお馴染み）“Free Lives”が設立した新レーベル“Cozy Lives”の第1弾タイトルとして、今年9月に国内外でローンチを果たし、高い評価を獲得した本格ドレス […]",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173326.html",
+        "date": "2026-12-01",
+        "is_translated": false
+      },
+      {
+        "title": "Star Wars Eclipse team hit by Quantic Dream's ongoing layoffs, following the closure of Spellcasters Chronicles",
+        "platform": "Rock Paper Shotgun",
+        "type": "review",
+        "description": "Back in June, Quantic Dream announced that development of the free-to-play MOBA Spellcasters Chronicles would come to an end - just months after its early access release - with this decision prospect",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.rockpapershotgun.com/star-wars-eclipse-team-hit-by-quantic-dreams-ongoing-layoffs-following-the-closure-of-spellcasters-chronicles",
+        "date": "2026-12-01",
+        "is_translated": true
       },
       {
         "title": "Warhammer 40,000: Dawn of War 4 review – The best RTS since StarCraft 2",
@@ -201,45 +229,6 @@
         "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-campaign-is-a-search-for-finesse-in-a-strategy-game-of-enveloping-attrition",
         "date": "2026-11-30",
         "is_translated": true
-      },
-      {
-        "title": "First Look at Henry Cavill's 'Voltron' Officially Reveals the Live-Action Sci-Fi Epic",
-        "platform": "Polygon",
-        "type": "review",
-        "description": "Prime Video's live-action Voltron movie starring Henry Cavill gets first images and a confirmed trailer release ahead of 2027 premiere.",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.polygon.com/henry-cavill-voltron-movie-first-images-trailer/",
-        "date": "2026-11-30",
-        "is_translated": true
-      },
-      {
-        "title": "『GTA6』はひたすら寄り道しちゃう。『MONOMOON』は謎解きの質が高くてかなりすごいゲーム。『NOYAKI』体験版はアイデアが秀逸。今週のゲーミング",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "Now Gamingは毎週日曜日、各ライターがその週にプレイしたゲームについて、ゆるく書きちらすコーナーです。572回目です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/now-gaming/20261129-481564/",
-        "date": "2026-11-29",
-        "is_translated": false
-      },
-      {
-        "title": "『アークナイツ：エンドフィールド』サービス開始10か月レビュー。まとめると、ストーリーは面白くなってきた、戦闘は楽しい、工業は問題あり",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "『アークナイツ：エンドフィールド』がサービス開始から何を描いてきたのか、何をプレイヤーに遊ばせてきたのかを振り返る。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/columnjp/ake-20261129-481524/",
-        "date": "2026-11-29",
-        "is_translated": false
       },
       {
         "title": "What are we all playing this weekend?",
@@ -481,5 +470,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-01T00:41:10.665048"
+  "last_updated": "2026-12-01T15:02:00.867347"
 }

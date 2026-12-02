@@ -116,6 +116,45 @@
         "is_translated": false
       },
       {
+        "title": "Thief: The Dark Project Remastered review: A new standard for remasters, and what this classic deserved",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "Nightdive's finest work to date.",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/games/third-person-shooter/thief-the-dark-project-remastered-review/",
+        "date": "2026-12-02",
+        "is_translated": true
+      },
+      {
+        "title": "SteelSeries Sensei Pro review",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "SteelSeries is most definitely back.",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/hardware/gaming-mice/steelseries-sensei-pro-review/",
+        "date": "2026-12-02",
+        "is_translated": true
+      },
+      {
+        "title": "6 years and 1 Xbox divorce later, State of Decay 3 has an early access release date",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "We've all been through a lot.",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/games/survival-crafting/6-years-and-1-xbox-divorce-later-state-of-decay-3-has-an-early-access-release-date/",
+        "date": "2026-12-02",
+        "is_translated": true
+      },
+      {
         "title": "フリュー新作『アスターコード』先行プレイ感想。ちゃんと難しい、「基礎」があるフリュー式正統派ソウルライク。しかし製品版へ向けて課題もあり",
         "platform": "AUTOMATON",
         "type": "review",
@@ -125,19 +164,6 @@
         "discount": "",
         "deadline": "",
         "url": "https://automaton-media.com/articles/reportjp/astercord-20261201-481786/",
-        "date": "2026-12-01",
-        "is_translated": false
-      },
-      {
-        "title": "高評価“中二病の深層心理”推理ゲーム『さとり中二病相談室 -第二現実の翻訳者-』Nintendo Switch版正式発表。イタい言動から痛みの真相を探る共感ミステリー",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "株式会社ファインは12月1日、Shadow Gloveが手がける『さとり中二病相談室 -第二現実の翻訳者-』のNintendo Switch版を開発中であると発表した。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261201-481915/",
         "date": "2026-12-01",
         "is_translated": false
       },
@@ -178,19 +204,6 @@
         "deadline": "",
         "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-campaign-is-a-search-for-finesse-in-a-strategy-game-of-enveloping-attrition",
         "date": "2026-11-30",
-        "is_translated": true
-      },
-      {
-        "title": "What are we all playing this weekend?",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "RPS' regular ritual of sharing the games we’re playing this weekend has taken a slightly unsettling turn, now that this year’s Advent Calendar Guessing Game is up and running and victory-",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-410",
-        "date": "2026-11-28",
         "is_translated": true
       }
     ],
@@ -407,5 +420,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-02T09:47:28.187230"
+  "last_updated": "2026-12-02T20:44:52.343242"
 }

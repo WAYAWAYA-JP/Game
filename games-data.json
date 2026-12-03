@@ -11,7 +11,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-02"
+        "date": "2026-12-03"
       },
       {
         "title": "Bread and Fred - Epic Games 無料配布中",
@@ -23,7 +23,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-02"
+        "date": "2026-12-03"
       },
       {
         "title": "TerraScape - Epic Games 無料配布中",
@@ -35,7 +35,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-02"
+        "date": "2026-12-03"
       }
     ],
     "bundle": [
@@ -90,30 +90,17 @@
     ],
     "review": [
       {
-        "title": "「Gothic 1 Remake」特集第3回：歴史的名作はどう生まれ変わったのか、忘れられない冒険が楽しめるフルリメイク徹底プレイレポート",
-        "platform": "doope!",
+        "title": "\"A bit of a blur\": having escaped the Xboxalypse, State of Decay 3 finally has a new publisher and an early access date",
+        "platform": "Rock Paper Shotgun",
         "type": "review",
-        "description": "今年6月にXBOX Series X|SとPC、海外PS5向けのローンチを果たし、非常に高い評価を獲得している「Gothic 1 Remake」ですが、発売後は初週50万本を突破する商業的な成功が報じられ、大規模なコンテ […]",
+        "description": "State of Decay 3 developers Undead Labs are no longer in quite such a state of decay. Having parted ways from Microsoft and Xbox this summer, they've finally secured a new publisher, Star Wars: Galac",
         "price": "",
         "originalPrice": "",
         "discount": "",
         "deadline": "",
-        "url": "https://doope.jp/2026/12172978.html",
-        "date": "2026-12-02",
-        "is_translated": false
-      },
-      {
-        "title": "映画「ストリートファイター」のデジタル配信が本日解禁、8分を超える吹き替え版の長尺プレビュー映像も",
-        "platform": "doope!",
-        "type": "review",
-        "description": "本日、パラマウント・ピクチャーズがプレスリリースを発行し、映画「ストリートファイター」のデジタル配信開始を発表。さらに、8分を超える吹き替え版の長尺プレビュー映像を国内向けに公開しました。 キタオ・サクライが監督を務めた […]",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173345.html",
-        "date": "2026-12-02",
-        "is_translated": false
+        "url": "https://www.rockpapershotgun.com/a-bit-of-a-blur-having-escaped-the-xboxalypse-state-of-decay-3-finally-has-a-new-publisher-and-an-early-access-date",
+        "date": "2026-12-03",
+        "is_translated": true
       },
       {
         "title": "Thief: The Dark Project Remastered review: A new standard for remasters, and what this classic deserved",
@@ -153,19 +140,6 @@
         "url": "https://www.pcgamer.com/games/survival-crafting/6-years-and-1-xbox-divorce-later-state-of-decay-3-has-an-early-access-release-date/",
         "date": "2026-12-02",
         "is_translated": true
-      },
-      {
-        "title": "フリュー新作『アスターコード』先行プレイ感想。ちゃんと難しい、「基礎」があるフリュー式正統派ソウルライク。しかし製品版へ向けて課題もあり",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "フリューの新作アクションRPG『アスターコード』の先行プレイ感想をお届けする。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/astercord-20261201-481786/",
-        "date": "2026-12-01",
-        "is_translated": false
       },
       {
         "title": "England's schools will get a game design GCSE from 2028, so \"young people can get started on building GTA 7, rather than just playing GTA 6\"",
@@ -420,5 +394,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-02T20:44:52.343242"
+  "last_updated": "2026-12-03T14:10:33.203288"
 }

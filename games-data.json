@@ -115,6 +115,19 @@
         "is_translated": false
       },
       {
+        "title": "What are we all playing this weekend?",
+        "platform": "Rock Paper Shotgun",
+        "type": "review",
+        "description": "I’m bringing WAWAPTW back to its roots: short intros. Here's the games we're playing. Read more",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-411",
+        "date": "2026-12-05",
+        "is_translated": true
+      },
+      {
         "title": "一撃即死ハイスピード斬撃アクション『天命：ALTERATION』体験版配信開始。剣か呪術か、瞬時のキャラ切り替えで“2人分戦う”特濃戦闘",
         "platform": "AUTOMATON",
         "type": "review",
@@ -163,19 +176,6 @@
         "discount": "",
         "deadline": "",
         "url": "https://automaton-media.com/articles/reportjp/20261204-482652/",
-        "date": "2026-12-04",
-        "is_translated": false
-      },
-      {
-        "title": "ホヨバ新作スローライフ『プチプラネット』で星に“生命と海”をもたらし、カニを捕まえて売ってきた。天地創造からの、ゆるゆる庶民生活",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "HoYoverseのスローライフゲーム『プチプラネット』の先行プレイレポートをお届けする。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/pp-20261204-482373/",
         "date": "2026-12-04",
         "is_translated": false
       },
@@ -419,5 +419,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-05T06:44:19.383750"
+  "last_updated": "2026-12-05T19:41:38.825587"
 }

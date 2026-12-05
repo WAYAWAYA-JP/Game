@@ -11,7 +11,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-04"
+        "date": "2026-12-05"
       },
       {
         "title": "TerraScape - Epic Games 無料配布中",
@@ -23,7 +23,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-04"
+        "date": "2026-12-05"
       }
     ],
     "bundle": [
@@ -37,7 +37,7 @@
         "discount": "",
         "deadline": "期間限定",
         "url": "https://www.humblebundle.com/bundles",
-        "date": "2026-12-04"
+        "date": "2026-12-05"
       },
       {
         "title": "Wholesome Snack 2026: Showcase Bundle",
@@ -49,7 +49,7 @@
         "discount": "",
         "deadline": "期間限定",
         "url": "https://www.humblebundle.com/bundles",
-        "date": "2026-12-04"
+        "date": "2026-12-05"
       },
       {
         "title": "Black Friday 2026",
@@ -101,6 +101,19 @@
       }
     ],
     "review": [
+      {
+        "title": "待望のローンチを果たした「Rayman Legends Retold」の発売後ロードマップがお披露目",
+        "platform": "doope!",
+        "type": "review",
+        "description": "先日、国内外でローンチを果たし、高い評価を獲得した傑作アクションの現世代フルリメイク「Rayman Legends Retold」（レイマン レジェンド リトールド）ですが、発売後の動向に注目が集まるなか、新たにUbis […]",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173428.html",
+        "date": "2026-12-05",
+        "is_translated": false
+      },
       {
         "title": "一撃即死ハイスピード斬撃アクション『天命：ALTERATION』体験版配信開始。剣か呪術か、瞬時のキャラ切り替えで“2人分戦う”特濃戦闘",
         "platform": "AUTOMATON",
@@ -406,5 +419,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-04T20:05:39.939878"
+  "last_updated": "2026-12-05T06:44:19.383750"
 }

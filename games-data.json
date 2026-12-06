@@ -102,6 +102,19 @@
     ],
     "review": [
       {
+        "title": "Tar Trek is Subnautica 2's scariest chapter so far, but also its smartest",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "If early access means well-designed updates like this, I'm all for it.",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/games/rpg/tar-trek-is-subnautica-2s-scariest-chapter-so-far-but-also-its-smartest/",
+        "date": "2026-12-06",
+        "is_translated": true
+      },
+      {
         "title": "待望のローンチを果たした「Rayman Legends Retold」の発売後ロードマップがお披露目",
         "platform": "doope!",
         "type": "review",
@@ -128,19 +141,6 @@
         "is_translated": true
       },
       {
-        "title": "Fortnite Infinite Officially Launches and Rewrites the Rules for a 'Victory Royale'",
-        "platform": "Polygon",
-        "type": "review",
-        "description": "Fortnite Infinite will be significantly shaking things up for players, including major gameplay elements like the Victory Royale.",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.polygon.com/fortnite-infinite-gameplay-changes-victory-royale/",
-        "date": "2026-12-05",
-        "is_translated": true
-      },
-      {
         "title": "一撃即死ハイスピード斬撃アクション『天命：ALTERATION』体験版配信開始。剣か呪術か、瞬時のキャラ切り替えで“2人分戦う”特濃戦闘",
         "platform": "AUTOMATON",
         "type": "review",
@@ -150,19 +150,6 @@
         "discount": "",
         "deadline": "",
         "url": "https://automaton-media.com/articles/newsjp/20261204-482741/",
-        "date": "2026-12-04",
-        "is_translated": false
-      },
-      {
-        "title": "しっかりめの「農業」「経営」ファンを対象としたAndroidゲームのプレイテスターを募集中、オンラインで実施へ。“ある程度のがっつりプレイ”が応募条件",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "ゲームテストプラットフォームのPlithus（プリダス）が、モバイルゲームのオンラインプレイテスターを募集中だ。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/plithus-20261204-482719/",
         "date": "2026-12-04",
         "is_translated": false
       },
@@ -406,5 +393,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-06T06:32:21.984506"
+  "last_updated": "2026-12-06T19:41:44.264444"
 }

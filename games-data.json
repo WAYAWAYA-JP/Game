@@ -11,7 +11,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       },
       {
         "title": "TerraScape - Epic Games 無料配布中",
@@ -23,7 +23,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     ],
     "bundle": [
@@ -37,7 +37,7 @@
         "discount": "",
         "deadline": "期間限定",
         "url": "https://www.humblebundle.com/bundles",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       },
       {
         "title": "Wholesome Snack 2026: Showcase Bundle",
@@ -49,7 +49,7 @@
         "discount": "",
         "deadline": "期間限定",
         "url": "https://www.humblebundle.com/bundles",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       },
       {
         "title": "Black Friday 2026",
@@ -128,6 +128,19 @@
         "is_translated": true
       },
       {
+        "title": "Fortnite Infinite Officially Launches and Rewrites the Rules for a 'Victory Royale'",
+        "platform": "Polygon",
+        "type": "review",
+        "description": "Fortnite Infinite will be significantly shaking things up for players, including major gameplay elements like the Victory Royale.",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.polygon.com/fortnite-infinite-gameplay-changes-victory-royale/",
+        "date": "2026-12-05",
+        "is_translated": true
+      },
+      {
         "title": "一撃即死ハイスピード斬撃アクション『天命：ALTERATION』体験版配信開始。剣か呪術か、瞬時のキャラ切り替えで“2人分戦う”特濃戦闘",
         "platform": "AUTOMATON",
         "type": "review",
@@ -150,32 +163,6 @@
         "discount": "",
         "deadline": "",
         "url": "https://automaton-media.com/articles/newsjp/plithus-20261204-482719/",
-        "date": "2026-12-04",
-        "is_translated": false
-      },
-      {
-        "title": "大ヒット『GTA6』がギネス記録を塗り替えまくる。「史上最高評価」「最速10億ドル売上」「最多予約」など、片っ端から認定ラッシュ",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "ギネス世界記録は12月1日、『グランド・セフト・オートVI（GTA6）』を「史上もっとも高い評価を受けたビデオゲーム」に認定した。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261204-482706/",
-        "date": "2026-12-04",
-        "is_translated": false
-      },
-      {
-        "title": "『シーオブレムナンツ』のローグライクRPG要素どこ？答えは「冒険全部」だった。大冒険丸ごと“周回”するゲーム、1周のスケールがおかしい",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "『シーオブレムナンツ』のクローズドβテスト版を先行プレイした感想をお届けする。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/20261204-482652/",
         "date": "2026-12-04",
         "is_translated": false
       },
@@ -419,5 +406,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-05T19:41:38.825587"
+  "last_updated": "2026-12-06T06:32:21.984506"
 }

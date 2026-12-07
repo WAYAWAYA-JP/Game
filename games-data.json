@@ -11,7 +11,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-06"
+        "date": "2026-12-07"
       },
       {
         "title": "TerraScape - Epic Games 無料配布中",
@@ -23,7 +23,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-06"
+        "date": "2026-12-07"
       }
     ],
     "bundle": [
@@ -37,7 +37,7 @@
         "discount": "",
         "deadline": "期間限定",
         "url": "https://www.humblebundle.com/bundles",
-        "date": "2026-12-06"
+        "date": "2026-12-07"
       },
       {
         "title": "Wholesome Snack 2026: Showcase Bundle",
@@ -49,7 +49,7 @@
         "discount": "",
         "deadline": "期間限定",
         "url": "https://www.humblebundle.com/bundles",
-        "date": "2026-12-06"
+        "date": "2026-12-07"
       },
       {
         "title": "Black Friday 2026",
@@ -102,6 +102,45 @@
     ],
     "review": [
       {
+        "title": "ホヨバ新作、アニマと冒険するRPG『崩壊：ネクサスアニマ』は、暴力沙汰も悪事も金儲けも「アニマ」頼み。大いなる力をしょうもないことに使える、自由な大都会共存生活",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "HoYoverse最新作『崩壊：ネクサスアニマ』のファイナルβテストレポートをお届けする。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/reportjp/hna-20261204-482452/",
+        "date": "2026-12-07",
+        "is_translated": false
+      },
+      {
+        "title": "「『The Elder Scrolls VI: Sentinel』発売まで生きられないかも」と吐露した難病のファンを、ベセスダが“特別先行プレイ”に招待。プレイ時間まで大幅延長サービス、夢の100分間",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "ある難病を抱えるRedditユーザーが「『TES6』をプレイできないまま死ぬのが怖い」と投稿したところ、Bethesdaの目に留まり、先行プレイする機会を得たことが注目を集めている。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261207-483117/",
+        "date": "2026-12-07",
+        "is_translated": false
+      },
+      {
+        "title": "古書店経営ゲーム「Tiny Bookshop」初のDLC“Arts and Crafts”が発売、リリーストレーラーも",
+        "platform": "doope!",
+        "type": "review",
+        "description": "昨年8月のローンチを経て高い評価を獲得し、先日累計100万本販売突破が報じられた古書店経営ゲーム「Tiny Bookshop」ですが、昨日予定通り新ロケーションや30種を超える新アイテムを導入する“Arts and Cr […]",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173545.html",
+        "date": "2026-12-06",
+        "is_translated": false
+      },
+      {
         "title": "Tar Trek is Subnautica 2's scariest chapter so far, but also its smartest",
         "platform": "PC Gamer",
         "type": "review",
@@ -115,19 +154,6 @@
         "is_translated": true
       },
       {
-        "title": "待望のローンチを果たした「Rayman Legends Retold」の発売後ロードマップがお披露目",
-        "platform": "doope!",
-        "type": "review",
-        "description": "先日、国内外でローンチを果たし、高い評価を獲得した傑作アクションの現世代フルリメイク「Rayman Legends Retold」（レイマン レジェンド リトールド）ですが、発売後の動向に注目が集まるなか、新たにUbis […]",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173428.html",
-        "date": "2026-12-05",
-        "is_translated": false
-      },
-      {
         "title": "What are we all playing this weekend?",
         "platform": "Rock Paper Shotgun",
         "type": "review",
@@ -139,19 +165,6 @@
         "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-411",
         "date": "2026-12-05",
         "is_translated": true
-      },
-      {
-        "title": "一撃即死ハイスピード斬撃アクション『天命：ALTERATION』体験版配信開始。剣か呪術か、瞬時のキャラ切り替えで“2人分戦う”特濃戦闘",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "ContinueGamesは12月4日、中華風サイバーパンクアクションゲーム『天命：ALTERATION』の体験版を配信した。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261204-482741/",
-        "date": "2026-12-04",
-        "is_translated": false
       },
       {
         "title": "Motive Studio's Iron Man flies towards a 2027 release date with a reveal trailer full of neat flying and groan-worthy quips",
@@ -393,5 +406,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-06T19:41:44.264444"
+  "last_updated": "2026-12-07T07:01:46.895242"
 }

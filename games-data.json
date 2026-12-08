@@ -11,7 +11,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-07"
+        "date": "2026-12-08"
       },
       {
         "title": "TerraScape - Epic Games 無料配布中",
@@ -23,7 +23,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-07"
+        "date": "2026-12-08"
       }
     ],
     "bundle": [
@@ -37,7 +37,19 @@
         "discount": "",
         "deadline": "期間限定",
         "url": "https://www.humblebundle.com/bundles",
-        "date": "2026-12-07"
+        "date": "2026-12-08"
+      },
+      {
+        "title": "Outright Games x GameMill BIG Family Fun Bundle",
+        "platform": "Humble Bundle",
+        "type": "bundle",
+        "description": "Humble BundleでOutright Games x GameMill BIG Family Fun Bundleが登場！複数のゲームがセットになった特別価格。期間限定のお得なバンドルです。",
+        "price": "お得価格",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "期間限定",
+        "url": "https://www.humblebundle.com/bundles",
+        "date": "2026-12-08"
       },
       {
         "title": "Wholesome Snack 2026: Showcase Bundle",
@@ -102,6 +114,19 @@
     ],
     "review": [
       {
+        "title": "基本プレイ無料『ラグナロク：アドベンチャーズ』試遊感想。戦闘も育成もかなり“楽”、成長を眺める楽しさに浸る放置RPG",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "今回、弊誌は『ラグアド』を先行プレイする機会を得た。遊んでまず感じたのは、とにかく「楽」だということ。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/reportjp/ragn-20261207-483221/",
+        "date": "2026-12-07",
+        "is_translated": false
+      },
+      {
         "title": "ホヨバ新作、アニマと冒険するRPG『崩壊：ネクサスアニマ』は、暴力沙汰も悪事も金儲けも「アニマ」頼み。大いなる力をしょうもないことに使える、自由な大都会共存生活",
         "platform": "AUTOMATON",
         "type": "review",
@@ -128,17 +153,30 @@
         "is_translated": false
       },
       {
-        "title": "古書店経営ゲーム「Tiny Bookshop」初のDLC“Arts and Crafts”が発売、リリーストレーラーも",
-        "platform": "doope!",
+        "title": "Guns Of Eschaton review: A game world whose systems keep stacking, and whose intrigue keeps growing",
+        "platform": "PC Gamer",
         "type": "review",
-        "description": "昨年8月のローンチを経て高い評価を獲得し、先日累計100万本販売突破が報じられた古書店経営ゲーム「Tiny Bookshop」ですが、昨日予定通り新ロケーションや30種を超える新アイテムを導入する“Arts and Cr […]",
+        "description": "Impossible at first glance, but reveals hidden depths along the way.",
         "price": "",
         "originalPrice": "",
         "discount": "",
         "deadline": "",
-        "url": "https://doope.jp/2026/12173545.html",
-        "date": "2026-12-06",
-        "is_translated": false
+        "url": "https://www.pcgamer.com/games/fps/guns-of-eschaton-review/",
+        "date": "2026-12-07",
+        "is_translated": true
+      },
+      {
+        "title": "Maono PD200W review",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "Who knew a wireless mic could sound this good? Or be this reasonably priced?",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/hardware/microphones/maono-pd200w-review/",
+        "date": "2026-12-07",
+        "is_translated": true
       },
       {
         "title": "Tar Trek is Subnautica 2's scariest chapter so far, but also its smartest",
@@ -176,19 +214,6 @@
         "discount": "",
         "deadline": "",
         "url": "https://www.rockpapershotgun.com/motive-studios-iron-man-flies-towards-a-2027-release-date-with-a-reveal-trailer-full-of-neat-flying-and-groan-worthy-quips",
-        "date": "2026-12-03",
-        "is_translated": true
-      },
-      {
-        "title": "\"A bit of a blur\": having escaped the Xboxalypse, State of Decay 3 finally has a new publisher and an early access date",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "State of Decay 3 developers Undead Labs are no longer in quite such a state of decay. Having parted ways from Microsoft and Xbox this summer, they've finally secured a new publisher, Star Wars: Galac",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/a-bit-of-a-blur-having-escaped-the-xboxalypse-state-of-decay-3-finally-has-a-new-publisher-and-an-early-access-date",
         "date": "2026-12-03",
         "is_translated": true
       }
@@ -406,5 +431,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-07T07:01:46.895242"
+  "last_updated": "2026-12-08T00:59:33.110650"
 }

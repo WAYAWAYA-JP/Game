@@ -28,10 +28,10 @@
     ],
     "bundle": [
       {
-        "title": "Award Nomination Bundle 2026",
+        "title": "Outright Games x GameMill BIG Family Fun Bundle",
         "platform": "Humble Bundle",
         "type": "bundle",
-        "description": "Humble BundleでAward Nomination Bundle 2026が登場！複数のゲームがセットになった特別価格。期間限定のお得なバンドルです。",
+        "description": "Humble BundleでOutright Games x GameMill BIG Family Fun Bundleが登場！複数のゲームがセットになった特別価格。期間限定のお得なバンドルです。",
         "price": "お得価格",
         "originalPrice": "",
         "discount": "",
@@ -40,10 +40,10 @@
         "date": "2026-12-08"
       },
       {
-        "title": "Outright Games x GameMill BIG Family Fun Bundle",
+        "title": "Award Nomination Bundle 2026",
         "platform": "Humble Bundle",
         "type": "bundle",
-        "description": "Humble BundleでOutright Games x GameMill BIG Family Fun Bundleが登場！複数のゲームがセットになった特別価格。期間限定のお得なバンドルです。",
+        "description": "Humble BundleでAward Nomination Bundle 2026が登場！複数のゲームがセットになった特別価格。期間限定のお得なバンドルです。",
         "price": "お得価格",
         "originalPrice": "",
         "discount": "",
@@ -114,6 +114,97 @@
     ],
     "review": [
       {
+        "title": "発売5年目の『グランツーリスモ７』、山内一典氏による自己評価は「85点」。大型アプデ試遊＆世界大会で見えた、残る課題と新たな挑戦",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "弊誌は、GTワールドシリーズの会場にて、Spec IV第2弾にて追加されるサーキット「オータムリンク」をひと足先に体験。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/reportjp/gt7-20261208-483471/",
+        "date": "2026-12-08",
+        "is_translated": false
+      },
+      {
+        "title": "『メイプルストーリー』大型アプデ「OVERDRIVE」は “おまかせ狩り”が新鮮な新職「レテ」と本気のタイパ改善が大反響、アクティブユーザー急増らしい。新ボス「メイリン」もあわせて先行プレイ感想",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "ネクソンは12月9日、『メイプルストーリー』の冬の大型アップデート「OVERDRIVE」を配信する。弊誌は今回、新職業「レテ」および新シーズンボス「メイリン」を一足先に体験する先行プレイの機会をいただいた。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/reportjp/maplestory-overdrive-20261208-483450/",
+        "date": "2026-12-08",
+        "is_translated": false
+      },
+      {
+        "title": "Path of Exile 2's 1.0 patch notes are 36,000 words long: Here's what you need to know before launch",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "Grinding Gear Games is preparing the action RPG to finally leave early access later this week.",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/",
+        "date": "2026-12-08",
+        "is_translated": true
+      },
+      {
+        "title": "You can start earning Guild Wars 3 goodies by playing Guild Wars 2 now",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "Complete achievements to earn rewards in both games.",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/games/mmo/you-can-start-earning-guild-wars-3-goodies-by-playing-guild-wars-2-now/",
+        "date": "2026-12-08",
+        "is_translated": true
+      },
+      {
+        "title": "Onimusha: Way of the Sword has sold 2 million copies within just 3 months, and the devs are astounded that 'so many of you are still playing'",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "Hopefully, we'll see some more wins this Thursday at The Game Awards.",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/",
+        "date": "2026-12-08",
+        "is_translated": true
+      },
+      {
+        "title": "Ex-Blizzard CCO's studio shuts down after its first game's early access: 'We're clearly much better at making games than we are at marketing them'",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "\"The Arkheron servers will shut down on December 31.\"",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/games/action/ex-blizzard-ccos-studio-shuts-down-after-its-first-games-early-access-were-clearly-much-better-at-making-games-than-we-are-at-marketing-them/",
+        "date": "2026-12-08",
+        "is_translated": true
+      },
+      {
+        "title": "\"Making games is incredibly hard\": Fortnight-old arena brawler Arkheron to shut down by end of year as Bonfire Studios implodes",
+        "platform": "Rock Paper Shotgun",
+        "type": "review",
+        "description": "Arkheron, Bonfire Studio's debut isometric battle royale that launched into early access just two weeks ago, will be shutting down on December 31st, as announced in a blog post by the team. The death",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.rockpapershotgun.com/making-games-is-incredibly-hard-fortnight-old-arena-brawler-arkheron-to-shut-down-by-end-of-year-as-bonfire-studios-implodes",
+        "date": "2026-12-08",
+        "is_translated": true
+      },
+      {
         "title": "基本プレイ無料『ラグナロク：アドベンチャーズ』試遊感想。戦闘も育成もかなり“楽”、成長を眺める楽しさに浸る放置RPG",
         "platform": "AUTOMATON",
         "type": "review",
@@ -123,32 +214,6 @@
         "discount": "",
         "deadline": "",
         "url": "https://automaton-media.com/articles/reportjp/ragn-20261207-483221/",
-        "date": "2026-12-07",
-        "is_translated": false
-      },
-      {
-        "title": "ホヨバ新作、アニマと冒険するRPG『崩壊：ネクサスアニマ』は、暴力沙汰も悪事も金儲けも「アニマ」頼み。大いなる力をしょうもないことに使える、自由な大都会共存生活",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "HoYoverse最新作『崩壊：ネクサスアニマ』のファイナルβテストレポートをお届けする。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/hna-20261204-482452/",
-        "date": "2026-12-07",
-        "is_translated": false
-      },
-      {
-        "title": "「『The Elder Scrolls VI: Sentinel』発売まで生きられないかも」と吐露した難病のファンを、ベセスダが“特別先行プレイ”に招待。プレイ時間まで大幅延長サービス、夢の100分間",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "ある難病を抱えるRedditユーザーが「『TES6』をプレイできないまま死ぬのが怖い」と投稿したところ、Bethesdaの目に留まり、先行プレイする機会を得たことが注目を集めている。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261207-483117/",
         "date": "2026-12-07",
         "is_translated": false
       },
@@ -166,32 +231,6 @@
         "is_translated": true
       },
       {
-        "title": "Maono PD200W review",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "Who knew a wireless mic could sound this good? Or be this reasonably priced?",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/hardware/microphones/maono-pd200w-review/",
-        "date": "2026-12-07",
-        "is_translated": true
-      },
-      {
-        "title": "Tar Trek is Subnautica 2's scariest chapter so far, but also its smartest",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "If early access means well-designed updates like this, I'm all for it.",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/games/rpg/tar-trek-is-subnautica-2s-scariest-chapter-so-far-but-also-its-smartest/",
-        "date": "2026-12-06",
-        "is_translated": true
-      },
-      {
         "title": "What are we all playing this weekend?",
         "platform": "Rock Paper Shotgun",
         "type": "review",
@@ -202,19 +241,6 @@
         "deadline": "",
         "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-411",
         "date": "2026-12-05",
-        "is_translated": true
-      },
-      {
-        "title": "Motive Studio's Iron Man flies towards a 2027 release date with a reveal trailer full of neat flying and groan-worthy quips",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "It feels like a millenia ago that Motive Studio's Iron Man game was announced (or, I guess four years ago), but here we are with an actual trailer. One that even has gameplay! And a release date! In",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/motive-studios-iron-man-flies-towards-a-2027-release-date-with-a-reveal-trailer-full-of-neat-flying-and-groan-worthy-quips",
-        "date": "2026-12-03",
         "is_translated": true
       }
     ],
@@ -431,5 +457,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-08T10:19:37.315126"
+  "last_updated": "2026-12-08T22:50:45.529543"
 }

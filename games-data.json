@@ -11,7 +11,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       },
       {
         "title": "TerraScape - Epic Games 無料配布中",
@@ -23,7 +23,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       }
     ],
     "bundle": [
@@ -37,7 +37,7 @@
         "discount": "",
         "deadline": "期間限定",
         "url": "https://www.humblebundle.com/bundles",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       },
       {
         "title": "Award Nomination Bundle 2026",
@@ -98,21 +98,35 @@
         "deadline": "期間限定",
         "url": "https://itch.io/bundles",
         "date": "2026-11-28"
-      },
-      {
-        "title": "Covert Operations: Stealth Bundle",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Humble BundleでCovert Operations: Stealth Bundleが登場！複数のゲームがセットになった特別価格。期間限定のお得なバンドルです。",
-        "price": "お得価格",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "期間限定",
-        "url": "https://www.humblebundle.com/bundles",
-        "date": "2026-11-25"
       }
     ],
     "review": [
+      {
+        "title": "Steamのケモノが島まるごとお掃除ゲーム『Muri: Wildwoods』、“好評率100％”の大人気スタート。生き物たちも洗ってなでなで、癒しのエコパワーウォッシュ",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "デベロッパーのSpeldosa Interactiveは12月7日、『Muri: Wildwoods』をリリースした。100件以上のレビューで100％好評を獲得している。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261209-483644/",
+        "date": "2026-12-09",
+        "is_translated": false
+      },
+      {
+        "title": "“多腕ガンマン”ソウルライクFPS『ガンズ・オブ・エスカトン』、さっそく「非常に好評」の人気ぶり。弾丸一発までビルドする、『Half-Life 2』アートディレクターが遺した終末西部劇",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "パブリッシャーの4Divinityは12月8日、Eschatology Entertainmentが手がける『ガンズ・オブ・エスカトン』を配信開始した。さっそくSteamユーザーレビューにて「非常に好評」ステータスを獲得している。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261209-483595/",
+        "date": "2026-12-09",
+        "is_translated": false
+      },
       {
         "title": "発売5年目の『グランツーリスモ７』、山内一典氏による自己評価は「85点」。大型アプデ試遊＆世界大会で見えた、残る課題と新たな挑戦",
         "platform": "AUTOMATON",
@@ -203,19 +217,6 @@
         "url": "https://www.rockpapershotgun.com/making-games-is-incredibly-hard-fortnight-old-arena-brawler-arkheron-to-shut-down-by-end-of-year-as-bonfire-studios-implodes",
         "date": "2026-12-08",
         "is_translated": true
-      },
-      {
-        "title": "基本プレイ無料『ラグナロク：アドベンチャーズ』試遊感想。戦闘も育成もかなり“楽”、成長を眺める楽しさに浸る放置RPG",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "今回、弊誌は『ラグアド』を先行プレイする機会を得た。遊んでまず感じたのは、とにかく「楽」だということ。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/ragn-20261207-483221/",
-        "date": "2026-12-07",
-        "is_translated": false
       },
       {
         "title": "Guns Of Eschaton review: A game world whose systems keep stacking, and whose intrigue keeps growing",
@@ -457,5 +458,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-08T22:50:45.529543"
+  "last_updated": "2026-12-09T10:23:33.862566"
 }

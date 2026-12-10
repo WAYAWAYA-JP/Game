@@ -114,6 +114,19 @@
     ],
     "review": [
       {
+        "title": "高評価ADV『シュレディンガーズ・コール』の2026年を振り返りながら裏話を教えてもらった。読者人気高い“あの曲”は、トラック数たったの8らしい",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "『シュレディンガーズ・コール』の開発チームにインタビューを実施。楽曲まわりを中心に2026年を振り返っていただいた。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/interviewsjp/sc-20261210-483870/",
+        "date": "2026-12-10",
+        "is_translated": false
+      },
+      {
         "title": "JRPGリスペクト『エッジ オブ メモリーズ』先行プレイ感想。クラシックなRPG……と思いきや、JRPGともオープンワールドゲームとも違う、戦闘重視のアクションRPG",
         "platform": "AUTOMATON",
         "type": "review",
@@ -123,6 +136,19 @@
         "discount": "",
         "deadline": "",
         "url": "https://automaton-media.com/articles/reportjp/edge-of-memories-20261210-483759/",
+        "date": "2026-12-10",
+        "is_translated": false
+      },
+      {
+        "title": "「CONTROL Resonant」の無料Steam体験版が配信開始、待望のフォトモードを含む1.5アップデートも",
+        "platform": "doope!",
+        "type": "review",
+        "description": "傑作“CONTROL”の続編として、今年9月下旬に待望のローンチを果たし、非常に高い評価を得て、明日放送されるTGA 2026のGOTYノミネートも果たした「CONTROL Resonant」ですが、新たにRemedy […]",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173733.html",
         "date": "2026-12-10",
         "is_translated": false
       },
@@ -140,30 +166,43 @@
         "is_translated": false
       },
       {
-        "title": "Steamのケモノが島まるごとお掃除ゲーム『Muri: Wildwoods』、“好評率100％”の大人気スタート。生き物たちも洗ってなでなで、癒しのエコパワーウォッシュ",
-        "platform": "AUTOMATON",
+        "title": "After its demo was cancelled to avoid AI vibe coders, Drunken Goddess Reflux scores a spot on Steam's most played list with 128,399 concurrent players in just 2 days",
+        "platform": "PC Gamer",
         "type": "review",
-        "description": "デベロッパーのSpeldosa Interactiveは12月7日、『Muri: Wildwoods』をリリースした。100件以上のレビューで100％好評を獲得している。",
+        "description": "PC Gamerによるレビュー記事。",
         "price": "",
         "originalPrice": "",
         "discount": "",
         "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261209-483644/",
-        "date": "2026-12-09",
-        "is_translated": false
+        "url": "https://www.pcgamer.com/games/roguelike/after-its-demo-was-cancelled-to-avoid-ai-vibe-coders-drunken-goddess-reflux-scores-a-spot-on-steams-most-played-list-with-128-399-concurrent-players-in-just-2-days/",
+        "date": "2026-12-10",
+        "is_translated": true
       },
       {
-        "title": "“多腕ガンマン”ソウルライクFPS『ガンズ・オブ・エスカトン』、さっそく「非常に好評」の人気ぶり。弾丸一発までビルドする、『Half-Life 2』アートディレクターが遺した終末西部劇",
-        "platform": "AUTOMATON",
+        "title": "Leaked KOTOR remake trailer has me hooting and hollering at some familiar voices",
+        "platform": "PC Gamer",
         "type": "review",
-        "description": "パブリッシャーの4Divinityは12月8日、Eschatology Entertainmentが手がける『ガンズ・オブ・エスカトン』を配信開始した。さっそくSteamユーザーレビューにて「非常に好評」ステータスを獲得している。",
+        "description": "Or else someone out there can do an excellent Raphael Sbarge impression.",
         "price": "",
         "originalPrice": "",
         "discount": "",
         "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261209-483595/",
-        "date": "2026-12-09",
-        "is_translated": false
+        "url": "https://www.pcgamer.com/games/rpg/leaked-kotor-remake-trailer-has-me-hooting-and-hollering-at-some-familiar-voices/",
+        "date": "2026-12-10",
+        "is_translated": true
+      },
+      {
+        "title": "Dune: Part Three Debuts With the Lowest Review Scores in the Trilogy",
+        "platform": "Polygon",
+        "type": "review",
+        "description": "Critics see Denis Villeneuve's Dune: Part Three as a beautiful piece of sci-fi media, but the plot becomes lost in a sandstorm.",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.polygon.com/dune-part-three-lowest-critic-reviews/",
+        "date": "2026-12-10",
+        "is_translated": true
       },
       {
         "title": "'You thought you were just playing Solitaire': Ex-Microsoft engineer Dave Plummer explains how Windows games weren't just for fun but had real purpose",
@@ -218,19 +257,6 @@
         "is_translated": true
       },
       {
-        "title": "発売5年目の『グランツーリスモ７』、山内一典氏による自己評価は「85点」。大型アプデ試遊＆世界大会で見えた、残る課題と新たな挑戦",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "弊誌は、GTワールドシリーズの会場にて、Spec IV第2弾にて追加されるサーキット「オータムリンク」をひと足先に体験。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/gt7-20261208-483471/",
-        "date": "2026-12-08",
-        "is_translated": false
-      },
-      {
         "title": "Path of Exile 2's 1.0 patch notes are 36,000 words long: Here's what you need to know before launch",
         "platform": "PC Gamer",
         "type": "review",
@@ -240,45 +266,6 @@
         "discount": "",
         "deadline": "",
         "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/",
-        "date": "2026-12-08",
-        "is_translated": true
-      },
-      {
-        "title": "You can start earning Guild Wars 3 goodies by playing Guild Wars 2 now",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "Complete achievements to earn rewards in both games.",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/games/mmo/you-can-start-earning-guild-wars-3-goodies-by-playing-guild-wars-2-now/",
-        "date": "2026-12-08",
-        "is_translated": true
-      },
-      {
-        "title": "Onimusha: Way of the Sword has sold 2 million copies within just 3 months, and the devs are astounded that 'so many of you are still playing'",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "Hopefully, we'll see some more wins this Thursday at The Game Awards.",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/",
-        "date": "2026-12-08",
-        "is_translated": true
-      },
-      {
-        "title": "Ex-Blizzard CCO's studio shuts down after its first game's early access: 'We're clearly much better at making games than we are at marketing them'",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "\"The Arkheron servers will shut down on December 31.\"",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/games/action/ex-blizzard-ccos-studio-shuts-down-after-its-first-games-early-access-were-clearly-much-better-at-making-games-than-we-are-at-marketing-them/",
         "date": "2026-12-08",
         "is_translated": true
       },
@@ -509,5 +496,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-10T02:00:31.732708"
+  "last_updated": "2026-12-10T13:42:40.353210"
 }

@@ -11,7 +11,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-09"
+        "date": "2026-12-10"
       },
       {
         "title": "TerraScape - Epic Games 無料配布中",
@@ -23,10 +23,22 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-09"
+        "date": "2026-12-10"
       }
     ],
     "bundle": [
+      {
+        "title": "Women-Led Games Grant Program Bundle",
+        "platform": "Humble Bundle",
+        "type": "bundle",
+        "description": "Humble BundleでWomen-Led Games Grant Program Bundleが登場！複数のゲームがセットになった特別価格。期間限定のお得なバンドルです。",
+        "price": "お得価格",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "期間限定",
+        "url": "https://www.humblebundle.com/bundles",
+        "date": "2026-12-10"
+      },
       {
         "title": "Outright Games x GameMill BIG Family Fun Bundle",
         "platform": "Humble Bundle",
@@ -102,6 +114,32 @@
     ],
     "review": [
       {
+        "title": "JRPGリスペクト『エッジ オブ メモリーズ』先行プレイ感想。クラシックなRPG……と思いきや、JRPGともオープンワールドゲームとも違う、戦闘重視のアクションRPG",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "『エッジ オブ メモリーズ』は『ウィッチャー3 ワイルドハント』のようなオープンワールドのアクションRPGでもなければ、『ペルソナ5』のようなJRPGとも異なるプレイフィールになっていると。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/reportjp/edge-of-memories-20261210-483759/",
+        "date": "2026-12-10",
+        "is_translated": false
+      },
+      {
+        "title": "2Dソウルライクアクションのシリーズ3作目「Salt and Sacrilege」がアナウンス、発売は2027年",
+        "platform": "doope!",
+        "type": "review",
+        "description": "本日放送された“Day of the Devs: The Game Awards Edition”にて、高い評価を獲得した“Salt and Sanctuary”と“Salt and Sacrifice”に続くSka S […]",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173748.html",
+        "date": "2026-12-10",
+        "is_translated": false
+      },
+      {
         "title": "Steamのケモノが島まるごとお掃除ゲーム『Muri: Wildwoods』、“好評率100％”の大人気スタート。生き物たちも洗ってなでなで、癒しのエコパワーウォッシュ",
         "platform": "AUTOMATON",
         "type": "review",
@@ -128,6 +166,58 @@
         "is_translated": false
       },
       {
+        "title": "'You thought you were just playing Solitaire': Ex-Microsoft engineer Dave Plummer explains how Windows games weren't just for fun but had real purpose",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "I don't know about you, but I want the full list.",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/software/windows/you-thought-you-were-just-playing-solitaire-ex-microsoft-engineer-dave-plummer-explains-how-windows-games-werent-just-for-fun-but-had-real-purpose/",
+        "date": "2026-12-09",
+        "is_translated": true
+      },
+      {
+        "title": "The House Before review: a cyborg mansion of rotten videogame designs, desperate to transcend itself",
+        "platform": "Rock Paper Shotgun",
+        "type": "review",
+        "description": "Yesterday I drilled into an egg and hatched out a Scrotum dedicated to denouncing traitors, which immediately denounced me. The organ came to life with a shriek of resentment. It saw no reason to b",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.rockpapershotgun.com/the-house-before-review-a-cyborg-mansion-of-rotten-videogame-designs-desperate-to-transcend-itself",
+        "date": "2026-12-09",
+        "is_translated": true
+      },
+      {
+        "title": "Forza Horizon 6 gets some competition, as Assetto Corsa Evo finally debuts its free roam mode that'll let you blast through sleepy German villages",
+        "platform": "Rock Paper Shotgun",
+        "type": "review",
+        "description": "It's been a while since I wrote about early access sim racer Assetto Corsa Evo, younger early access sibling to the uber popular and highly moddable Steam mainstay which pretty much allows you to rac",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.rockpapershotgun.com/forza-horizon-6-gets-some-competition-as-assetto-corsa-evo-finally-debuts-its-free-roam-mode-thatll-let-you-blast-through-sleepy-german-villages",
+        "date": "2026-12-09",
+        "is_translated": true
+      },
+      {
+        "title": "Ardenfall, with its Morrowind-like world full of judgy NPCs and clever baddies, makes its way into early access in January 2027",
+        "platform": "Rock Paper Shotgun",
+        "type": "review",
+        "description": "In this economy, who knows if and when Elder Scrolls 6 is ever going to come out (a game you should be staying well clear of anyway considering the ongoing boycott against Microsoft and Xbox as call",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.rockpapershotgun.com/ardenfall-with-its-morrowind-like-world-full-of-judgy-npcs-and-clever-baddies-makes-its-way-into-early-access-in-january-2027",
+        "date": "2026-12-09",
+        "is_translated": true
+      },
+      {
         "title": "発売5年目の『グランツーリスモ７』、山内一典氏による自己評価は「85点」。大型アプデ試遊＆世界大会で見えた、残る課題と新たな挑戦",
         "platform": "AUTOMATON",
         "type": "review",
@@ -137,19 +227,6 @@
         "discount": "",
         "deadline": "",
         "url": "https://automaton-media.com/articles/reportjp/gt7-20261208-483471/",
-        "date": "2026-12-08",
-        "is_translated": false
-      },
-      {
-        "title": "『メイプルストーリー』大型アプデ「OVERDRIVE」は “おまかせ狩り”が新鮮な新職「レテ」と本気のタイパ改善が大反響、アクティブユーザー急増らしい。新ボス「メイリン」もあわせて先行プレイ感想",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "ネクソンは12月9日、『メイプルストーリー』の冬の大型アップデート「OVERDRIVE」を配信する。弊誌は今回、新職業「レテ」および新シーズンボス「メイリン」を一足先に体験する先行プレイの機会をいただいた。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/maplestory-overdrive-20261208-483450/",
         "date": "2026-12-08",
         "is_translated": false
       },
@@ -216,32 +293,6 @@
         "deadline": "",
         "url": "https://www.rockpapershotgun.com/making-games-is-incredibly-hard-fortnight-old-arena-brawler-arkheron-to-shut-down-by-end-of-year-as-bonfire-studios-implodes",
         "date": "2026-12-08",
-        "is_translated": true
-      },
-      {
-        "title": "Guns Of Eschaton review: A game world whose systems keep stacking, and whose intrigue keeps growing",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "Impossible at first glance, but reveals hidden depths along the way.",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/games/fps/guns-of-eschaton-review/",
-        "date": "2026-12-07",
-        "is_translated": true
-      },
-      {
-        "title": "What are we all playing this weekend?",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "I’m bringing WAWAPTW back to its roots: short intros. Here's the games we're playing. Read more",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-411",
-        "date": "2026-12-05",
         "is_translated": true
       }
     ],
@@ -458,5 +509,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-09T10:23:33.862566"
+  "last_updated": "2026-12-10T02:00:31.732708"
 }

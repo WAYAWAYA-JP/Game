@@ -162,28 +162,15 @@
     ],
     "review": [
       {
-        "title": "大宇宙アクションRPG『EXODUS』体験版サプライズ配信開始。『Mass Effect』元開発者らによる新作が触れる",
+        "title": "Steamで「賛否両論」だったゲーム『Storyteller』、3年半かけて「圧倒的に好評」まで持ち直す。重ねたアプデが結実して開発者歓喜、止まらぬ追いアプデ",
         "platform": "AUTOMATON",
         "type": "review",
-        "description": "Archetype EntertainmentおよびWizards of the Coastは12月11日、アクションRPG『EXODUS』の体験版を配信開始した。",
+        "description": "インディーゲーム開発者のDaniel Benmergui氏は12月6日、開発を手がけた『Storyteller』のSteamユーザーレビューに関して言及。同作は発売当初「賛否両論」であったが、3年を経て直近30日間のスコアである「最近のレビュー」で「圧倒的に好評」ステータスを獲得したことを報告した。",
         "price": "",
         "originalPrice": "",
         "discount": "",
         "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/exodus-20261211-484248/",
-        "date": "2026-12-11",
-        "is_translated": false
-      },
-      {
-        "title": "最大3人マルチ対応ローグライトアクション『Windblown』来年3月5日に正式リリース決定。『Dead Cells』開発元が手がけた高評価作品、ついにラスボスが登場へ",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "Motion Twinは12月11日、ローグライトアクションゲーム『Windblown』を2027年3月4日に正式リリースすると発表した。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261211-484146/",
+        "url": "https://automaton-media.com/articles/newsjp/20261211-484417/",
         "date": "2026-12-11",
         "is_translated": false
       },
@@ -210,6 +197,19 @@
         "discount": "",
         "deadline": "",
         "url": "https://www.pcgamer.com/games/fps/the-next-bioshock-game-and-a-complete-ground-up-remake-of-the-original-revealed-at-the-game-awards/",
+        "date": "2026-12-11",
+        "is_translated": true
+      },
+      {
+        "title": "Nic Cage’s Unnerving 'Silence of the Lambs' Riff Officially Arrives on Netflix",
+        "platform": "Polygon",
+        "type": "review",
+        "description": "Osgood Perkins’ Longlegs is now streaming on Netflix. Maika Monroe plays an FBI agent hunting an elusive serial killer played by Nicolas Cage.",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.polygon.com/longlegs-streaming-netflix-nicolas-cage/",
         "date": "2026-12-11",
         "is_translated": true
       },
@@ -249,19 +249,6 @@
         "discount": "",
         "deadline": "",
         "url": "https://www.rockpapershotgun.com/forza-horizon-6-gets-some-competition-as-assetto-corsa-evo-finally-debuts-its-free-roam-mode-thatll-let-you-blast-through-sleepy-german-villages",
-        "date": "2026-12-09",
-        "is_translated": true
-      },
-      {
-        "title": "Ardenfall, with its Morrowind-like world full of judgy NPCs and clever baddies, makes its way into early access in January 2027",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "In this economy, who knows if and when Elder Scrolls 6 is ever going to come out (a game you should be staying well clear of anyway considering the ongoing boycott against Microsoft and Xbox as call",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/ardenfall-with-its-morrowind-like-world-full-of-judgy-npcs-and-clever-baddies-makes-its-way-into-early-access-in-january-2027",
         "date": "2026-12-09",
         "is_translated": true
       }
@@ -479,5 +466,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-11T05:01:14.552923"
+  "last_updated": "2026-12-11T14:13:10.143255"
 }

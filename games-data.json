@@ -2,16 +2,52 @@
   "pc": {
     "free": [
       {
-        "title": "Strange Antiquities - Epic Games 無料配布中",
+        "title": "Eternal Threads - Epic Games 無料配布中",
         "platform": "Epic Games",
         "type": "free",
-        "description": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends exploration to uncover strange secrets.",
+        "description": "『Eternal Threads』は、時間を操作し、選択することで、結末を変えていく、シングルプレイでストーリー主体のパズルゲームです。",
         "price": "無料",
-        "originalPrice": "¥1,750",
+        "originalPrice": "¥1,980",
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
+      },
+      {
+        "title": "ゴーストランナー 2 - Epic Games 無料配布中",
+        "platform": "Epic Games",
+        "type": "free",
+        "description": "『ゴーストランナー 2』は、サイバーパンクの街を駆け抜けるハードコアFPPアクションゲーム！『ゴーストランナー』で好評だった要素に加え、熾烈なボス戦、没入感あふれる新たなストーリー、迫力満点のバイクステージ、改良されたスキル、サイバー忍者アクションが集結！",
+        "price": "無料",
+        "originalPrice": "¥4,880",
+        "discount": "100% OFF",
+        "deadline": "期間限定",
+        "url": "https://store.epicgames.com/ja/free-games",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "LISA: Definitive Edition - Epic Games 無料配布中",
+        "platform": "Epic Games",
+        "type": "free",
+        "description": "オレイサを探索し、オリジナルのストーリー重視のRPG『LISA: The Painful』とその続編『LISA: The Joyful』を収録した『LISA: Definitive Edition』で、倒錯した謎を明かそう。",
+        "price": "無料",
+        "originalPrice": "¥3,380",
+        "discount": "100% OFF",
+        "deadline": "期間限定",
+        "url": "https://store.epicgames.com/ja/free-games",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Monument Valley - Epic Games 無料配布中",
+        "platform": "Epic Games",
+        "type": "free",
+        "description": "奇想天外な環境を進み、目を惑わすパズルを解きながら、許しの旅へと出かけましょう。この瞑想的なパズルゲームでモニュメントを操作し、展開する道を作りながら、斬新かつシュールで神秘的な世界を探検しましょう。",
+        "price": "無料",
+        "originalPrice": "¥920",
+        "discount": "100% OFF",
+        "deadline": "期間限定",
+        "url": "https://store.epicgames.com/ja/free-games",
+        "date": "2026-12-11"
       },
       {
         "title": "TerraScape - Epic Games 無料配布中",
@@ -23,7 +59,19 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Skull and Bones Deluxe Edition - Epic Games 無料配布中",
+        "platform": "Epic Games",
+        "type": "free",
+        "description": "Skull and Bones Deluxe Edition",
+        "price": "無料",
+        "originalPrice": "¥0",
+        "discount": "100% OFF",
+        "deadline": "期間限定",
+        "url": "https://store.epicgames.com/ja/free-games",
+        "date": "2026-12-11"
       }
     ],
     "bundle": [
@@ -37,7 +85,7 @@
         "discount": "",
         "deadline": "期間限定",
         "url": "https://www.humblebundle.com/bundles",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "title": "Outright Games x GameMill BIG Family Fun Bundle",
@@ -114,107 +162,68 @@
     ],
     "review": [
       {
-        "title": "高評価ADV『シュレディンガーズ・コール』の2026年を振り返りながら裏話を教えてもらった。読者人気高い“あの曲”は、トラック数たったの8らしい",
+        "title": "大宇宙アクションRPG『EXODUS』体験版サプライズ配信開始。『Mass Effect』元開発者らによる新作が触れる",
         "platform": "AUTOMATON",
         "type": "review",
-        "description": "『シュレディンガーズ・コール』の開発チームにインタビューを実施。楽曲まわりを中心に2026年を振り返っていただいた。",
+        "description": "Archetype EntertainmentおよびWizards of the Coastは12月11日、アクションRPG『EXODUS』の体験版を配信開始した。",
         "price": "",
         "originalPrice": "",
         "discount": "",
         "deadline": "",
-        "url": "https://automaton-media.com/articles/interviewsjp/sc-20261210-483870/",
-        "date": "2026-12-10",
+        "url": "https://automaton-media.com/articles/newsjp/exodus-20261211-484248/",
+        "date": "2026-12-11",
         "is_translated": false
       },
       {
-        "title": "JRPGリスペクト『エッジ オブ メモリーズ』先行プレイ感想。クラシックなRPG……と思いきや、JRPGともオープンワールドゲームとも違う、戦闘重視のアクションRPG",
+        "title": "最大3人マルチ対応ローグライトアクション『Windblown』来年3月5日に正式リリース決定。『Dead Cells』開発元が手がけた高評価作品、ついにラスボスが登場へ",
         "platform": "AUTOMATON",
         "type": "review",
-        "description": "『エッジ オブ メモリーズ』は『ウィッチャー3 ワイルドハント』のようなオープンワールドのアクションRPGでもなければ、『ペルソナ5』のようなJRPGとも異なるプレイフィールになっていると。",
+        "description": "Motion Twinは12月11日、ローグライトアクションゲーム『Windblown』を2027年3月4日に正式リリースすると発表した。",
         "price": "",
         "originalPrice": "",
         "discount": "",
         "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/edge-of-memories-20261210-483759/",
-        "date": "2026-12-10",
+        "url": "https://automaton-media.com/articles/newsjp/20261211-484146/",
+        "date": "2026-12-11",
         "is_translated": false
       },
       {
-        "title": "「CONTROL Resonant」の無料Steam体験版が配信開始、待望のフォトモードを含む1.5アップデートも",
-        "platform": "doope!",
-        "type": "review",
-        "description": "傑作“CONTROL”の続編として、今年9月下旬に待望のローンチを果たし、非常に高い評価を得て、明日放送されるTGA 2026のGOTYノミネートも果たした「CONTROL Resonant」ですが、新たにRemedy […]",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173733.html",
-        "date": "2026-12-10",
-        "is_translated": false
-      },
-      {
-        "title": "2Dソウルライクアクションのシリーズ3作目「Salt and Sacrilege」がアナウンス、発売は2027年",
-        "platform": "doope!",
-        "type": "review",
-        "description": "本日放送された“Day of the Devs: The Game Awards Edition”にて、高い評価を獲得した“Salt and Sanctuary”と“Salt and Sacrifice”に続くSka S […]",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173748.html",
-        "date": "2026-12-10",
-        "is_translated": false
-      },
-      {
-        "title": "After its demo was cancelled to avoid AI vibe coders, Drunken Goddess Reflux scores a spot on Steam's most played list with 128,399 concurrent players in just 2 days",
+        "title": "Who is Zayin in The Witcher 4?",
         "platform": "PC Gamer",
         "type": "review",
-        "description": "PC Gamerによるレビュー記事。",
+        "description": "Ciri has a new pal, played by Travis Fimmel.",
         "price": "",
         "originalPrice": "",
         "discount": "",
         "deadline": "",
-        "url": "https://www.pcgamer.com/games/roguelike/after-its-demo-was-cancelled-to-avoid-ai-vibe-coders-drunken-goddess-reflux-scores-a-spot-on-steams-most-played-list-with-128-399-concurrent-players-in-just-2-days/",
-        "date": "2026-12-10",
+        "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-zayin/",
+        "date": "2026-12-11",
         "is_translated": true
       },
       {
-        "title": "Leaked KOTOR remake trailer has me hooting and hollering at some familiar voices",
+        "title": "The next BioShock game, plus 'a complete ground-up remake' of the original, revealed at The Game Awards",
         "platform": "PC Gamer",
         "type": "review",
-        "description": "Or else someone out there can do an excellent Raphael Sbarge impression.",
+        "description": "BioShock: Memento Mori promises \"mature, dark, immersive, and emergent storytelling and gameplay.\"",
         "price": "",
         "originalPrice": "",
         "discount": "",
         "deadline": "",
-        "url": "https://www.pcgamer.com/games/rpg/leaked-kotor-remake-trailer-has-me-hooting-and-hollering-at-some-familiar-voices/",
-        "date": "2026-12-10",
+        "url": "https://www.pcgamer.com/games/fps/the-next-bioshock-game-and-a-complete-ground-up-remake-of-the-original-revealed-at-the-game-awards/",
+        "date": "2026-12-11",
         "is_translated": true
       },
       {
-        "title": "Dune: Part Three Debuts With the Lowest Review Scores in the Trilogy",
-        "platform": "Polygon",
+        "title": "Boomer shooter turned dungeon crawler Dungeons of DUSK sets its bloody sights on an early access release window",
+        "platform": "Rock Paper Shotgun",
         "type": "review",
-        "description": "Critics see Denis Villeneuve's Dune: Part Three as a beautiful piece of sci-fi media, but the plot becomes lost in a sandstorm.",
+        "description": "The idea of turning something as explosive and volatile like the boomer shooter DUSK and turning it into a more methodical, slower-paced dungeon crawler is an incredibly funny one, but that's exactl",
         "price": "",
         "originalPrice": "",
         "discount": "",
         "deadline": "",
-        "url": "https://www.polygon.com/dune-part-three-lowest-critic-reviews/",
+        "url": "https://www.rockpapershotgun.com/boomer-shooter-turned-dungeon-crawler-dungeons-of-dusk-sets-its-bloody-sights-on-an-early-access-release-window",
         "date": "2026-12-10",
-        "is_translated": true
-      },
-      {
-        "title": "'You thought you were just playing Solitaire': Ex-Microsoft engineer Dave Plummer explains how Windows games weren't just for fun but had real purpose",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "I don't know about you, but I want the full list.",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/software/windows/you-thought-you-were-just-playing-solitaire-ex-microsoft-engineer-dave-plummer-explains-how-windows-games-werent-just-for-fun-but-had-real-purpose/",
-        "date": "2026-12-09",
         "is_translated": true
       },
       {
@@ -254,32 +263,6 @@
         "deadline": "",
         "url": "https://www.rockpapershotgun.com/ardenfall-with-its-morrowind-like-world-full-of-judgy-npcs-and-clever-baddies-makes-its-way-into-early-access-in-january-2027",
         "date": "2026-12-09",
-        "is_translated": true
-      },
-      {
-        "title": "Path of Exile 2's 1.0 patch notes are 36,000 words long: Here's what you need to know before launch",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "Grinding Gear Games is preparing the action RPG to finally leave early access later this week.",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/",
-        "date": "2026-12-08",
-        "is_translated": true
-      },
-      {
-        "title": "\"Making games is incredibly hard\": Fortnight-old arena brawler Arkheron to shut down by end of year as Bonfire Studios implodes",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "Arkheron, Bonfire Studio's debut isometric battle royale that launched into early access just two weeks ago, will be shutting down on December 31st, as announced in a blog post by the team. The death",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/making-games-is-incredibly-hard-fortnight-old-arena-brawler-arkheron-to-shut-down-by-end-of-year-as-bonfire-studios-implodes",
-        "date": "2026-12-08",
         "is_translated": true
       }
     ],
@@ -496,5 +479,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-10T13:42:40.353210"
+  "last_updated": "2026-12-11T05:01:14.552923"
 }

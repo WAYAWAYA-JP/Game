@@ -102,6 +102,19 @@
     ],
     "review": [
       {
+        "title": "高評価電車アクション『電車アタック』開発元、現時点では「続編の構想なし」。まだやりたいことが山積みなので、来年初頭からさっそく大型アプデ配信予定",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "人気を博している『電車アタック』について、開発チームは同作のアップデートに注力しており、現時点では続編の計画はないという。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261212-484684/",
+        "date": "2026-12-12",
+        "is_translated": false
+      },
+      {
         "title": "注目のミステリーアクションRPG『白銀の城』の街を歩くと、“ただの散歩”じゃすまない。ボス戦も「怪事件」も始まる濃密バトル推理都市、ひと足早く遊んできた",
         "platform": "AUTOMATON",
         "type": "review",
@@ -113,6 +126,19 @@
         "url": "https://automaton-media.com/articles/reportjp/20261212-484611/",
         "date": "2026-12-12",
         "is_translated": false
+      },
+      {
+        "title": "What are we all playing this weekend?",
+        "platform": "Rock Paper Shotgun",
+        "type": "review",
+        "description": "With Christmas barreling towards us like a loose bear wearing a festive hat, this weekend is one to curl up in a ball and play dead. By which I of course mean, stay in bed and hide from the extensive",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-412",
+        "date": "2026-12-12",
+        "is_translated": true
       },
       {
         "title": "Steamで「賛否両論」だったゲーム『Storyteller』、3年半かけて「圧倒的に好評」まで持ち直す。重ねたアプデが結実して開発者歓喜、止まらぬ追いアプデ",
@@ -177,19 +203,6 @@
         "deadline": "",
         "url": "https://www.rockpapershotgun.com/boomer-shooter-turned-dungeon-crawler-dungeons-of-dusk-sets-its-bloody-sights-on-an-early-access-release-window",
         "date": "2026-12-10",
-        "is_translated": true
-      },
-      {
-        "title": "The House Before review: a cyborg mansion of rotten videogame designs, desperate to transcend itself",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "Yesterday I drilled into an egg and hatched out a Scrotum dedicated to denouncing traitors, which immediately denounced me. The organ came to life with a shriek of resentment. It saw no reason to b",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/the-house-before-review-a-cyborg-mansion-of-rotten-videogame-designs-desperate-to-transcend-itself",
-        "date": "2026-12-09",
         "is_translated": true
       }
     ],
@@ -406,5 +419,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-12T04:48:38.376736"
+  "last_updated": "2026-12-12T14:06:49.896585"
 }

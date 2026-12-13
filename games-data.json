@@ -102,6 +102,45 @@
     ],
     "review": [
       {
+        "title": "最大8人協力・“カジノ掘り出し”ギャンブルゲーム『アンダーグラウンドカジノ』発表＋Steam体験版配信。土の下に眠る「地下カジノ」を採掘、“爆発不可避”のマシンでチップ稼ぎ",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "ゲーム開発者のヤマダ/YAMADA氏は12月13日、『アンダーグラウンドカジノ』を発表した。本作はソロプレイから最大8人での協力プレイに対応する、「穴掘り×ギャンブル」ゲームだ。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261213-484766/",
+        "date": "2026-12-13",
+        "is_translated": false
+      },
+      {
+        "title": "There may be eldritch tentacles hunting my train, but I don't want to stop talking to Dreadline Express's characters with playing cards",
+        "platform": "Rock Paper Shotgun",
+        "type": "review",
+        "description": "What's that chuff chuff chuff sound? It's hard to tell at this distance, but could it be the steam train from the Polar Express? Is affable international treasure Tom Hanks coming to a stop at Adven",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.rockpapershotgun.com/there-may-be-eldritch-tentacles-hunting-my-train-but-i-dont-want-to-stop-talking-to-dreadline-expresss-characters-with-playing-cards",
+        "date": "2026-12-13",
+        "is_translated": true
+      },
+      {
+        "title": "Bruce Willis’ 118-Minute Time-Travel Thriller Is One of the Best Sci-Fi Movies on Netflix",
+        "platform": "Polygon",
+        "type": "review",
+        "description": "Watch Rian Johnson’s Looper on Netflix. Joseph Gordon-Levitt plays a hit man ordered to kill his future self, played by Bruce Willis.",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.polygon.com/looper-sci-fi-thriller-bruce-willis-netflix/",
+        "date": "2026-12-13",
+        "is_translated": true
+      },
+      {
         "title": "5 Sci-Fi Sequels That Are 10/10 Masterpieces",
         "platform": "Polygon",
         "type": "review",
@@ -445,5 +484,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-13T03:35:13.124132"
+  "last_updated": "2026-12-13T12:23:38.387967"
 }

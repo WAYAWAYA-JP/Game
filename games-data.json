@@ -11,7 +11,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-12"
+        "date": "2026-12-13"
       }
     ],
     "bundle": [
@@ -25,7 +25,7 @@
         "discount": "",
         "deadline": "期間限定",
         "url": "https://www.humblebundle.com/bundles",
-        "date": "2026-12-12"
+        "date": "2026-12-13"
       },
       {
         "title": "Women-Led Games Grant Program Bundle",
@@ -102,6 +102,19 @@
     ],
     "review": [
       {
+        "title": "5 Sci-Fi Sequels That Are 10/10 Masterpieces",
+        "platform": "Polygon",
+        "type": "review",
+        "description": "These classic, time-tested picks never disappoint.",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.polygon.com/best-sci-fi-movie-sequels-perfect-masterpieces/",
+        "date": "2026-12-13",
+        "is_translated": true
+      },
+      {
         "title": "高評価電車アクション『電車アタック』開発元、現時点では「続編の構想なし」。まだやりたいことが山積みなので、来年初頭からさっそく大型アプデ配信予定",
         "platform": "AUTOMATON",
         "type": "review",
@@ -126,6 +139,19 @@
         "url": "https://automaton-media.com/articles/reportjp/20261212-484611/",
         "date": "2026-12-12",
         "is_translated": false
+      },
+      {
+        "title": "Grand Theft Auto: Vice City review (2003)",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "Viva anarchy - it's the finest, Day-Glo-est hour yet for the Grand Theft Auto series",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-vice-city-review-2003/",
+        "date": "2026-12-12",
+        "is_translated": true
       },
       {
         "title": "What are we all playing this weekend?",
@@ -419,5 +445,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-12T14:06:49.896585"
+  "last_updated": "2026-12-13T03:35:13.124132"
 }

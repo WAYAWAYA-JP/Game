@@ -90,6 +90,32 @@
     ],
     "review": [
       {
+        "title": "“お姉さん系上司”との微百合ADV『余燼列車』、好評率100％の熱烈スタート。「量子パズル」や経営パートもある、怪しい巨大企業でのSF推理劇",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "WindField Gamesは12月11日、plasmafallが手がける『余燼列車』をリリースした。リリース後、本作は100％の好評率を誇る高評価を獲得している。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261214-484870/",
+        "date": "2026-12-14",
+        "is_translated": false
+      },
+      {
+        "title": "Path of Exile 2 Sees Nearly a Million Players Online After 1.0 Launch",
+        "platform": "Polygon",
+        "type": "review",
+        "description": "Grinding Gear Games' action RPG has left early access and gone free-to-play on PC, PS5, and Xbox",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.polygon.com/path-of-exile-2-steam-players-launch/",
+        "date": "2026-12-14",
+        "is_translated": true
+      },
+      {
         "title": "最大8人協力・“カジノ掘り出し”ギャンブルゲーム『アンダーグラウンドカジノ』発表＋Steam体験版配信。土の下に眠る「地下カジノ」を採掘、“爆発不可避”のマシンでチップ稼ぎ",
         "platform": "AUTOMATON",
         "type": "review",
@@ -125,19 +151,6 @@
         "discount": "",
         "deadline": "",
         "url": "https://automaton-media.com/articles/newsjp/20261212-484684/",
-        "date": "2026-12-12",
-        "is_translated": false
-      },
-      {
-        "title": "注目のミステリーアクションRPG『白銀の城』の街を歩くと、“ただの散歩”じゃすまない。ボス戦も「怪事件」も始まる濃密バトル推理都市、ひと足早く遊んできた",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "『白銀の城』先行試遊のインプレッションについて紹介する。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/20261212-484611/",
         "date": "2026-12-12",
         "is_translated": false
       },
@@ -420,5 +433,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-14T02:57:27.651908"
+  "last_updated": "2026-12-14T13:07:59.369263"
 }

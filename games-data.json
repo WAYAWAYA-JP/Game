@@ -11,7 +11,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       }
     ],
     "bundle": [
@@ -25,7 +25,7 @@
         "discount": "",
         "deadline": "期間限定",
         "url": "https://www.humblebundle.com/bundles",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       },
       {
         "title": "Women-Led Games Grant Program Bundle",
@@ -74,32 +74,20 @@
         "deadline": "期間限定",
         "url": "https://www.humblebundle.com/bundles",
         "date": "2026-12-07"
-      },
-      {
-        "title": "Black Friday 2026",
-        "platform": "Itch.io",
-        "type": "bundle",
-        "description": "Itch.ioでBlack Friday 2026が登場！インディーゲーム開発者を支援するバンドル。",
-        "price": "お得価格",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "期間限定",
-        "url": "https://itch.io/bundles",
-        "date": "2026-12-02"
       }
     ],
     "review": [
       {
-        "title": "愛犬とのんびり釣りが楽しめる「Cast n Chill」のPS5版発売日が2026年12月21日に決定",
+        "title": "Skyrim/Oblivion系オープンワールドRPG“Tainted Grail”の始まりと終わりを描く最終作「Tainted Grail: A King Foretold」がアナウンス、発売は2027年春",
         "platform": "doope!",
         "type": "review",
-        "description": "昨年6月にPC版のローンチを果たし、非常に高い評価を獲得した豪Wombat Brawlerのチルな釣りゲーム「Cast n Chill」ですが、新たにSIEがPS5版の発売日をアナウンスし、2026年12月21日の海外ロ […]",
+        "description": "アーサー王伝説にインスパイアされたSkyrim/Oblivion系のダークファンタジーオープンワールRPGとして、昨年5月に正式リリースを果たし、非常に高い評価を獲得したQuestlineの「Tainted Grail: […]",
         "price": "",
         "originalPrice": "",
         "discount": "",
         "deadline": "",
-        "url": "https://doope.jp/2026/12173877.html",
-        "date": "2026-12-15",
+        "url": "https://doope.jp/2026/12173875.html",
+        "date": "2026-12-16",
         "is_translated": false
       },
       {
@@ -155,6 +143,32 @@
         "is_translated": true
       },
       {
+        "title": "Avengers: Doomsday Reviews Are Officially In — and They're Not Pretty",
+        "platform": "Polygon",
+        "type": "review",
+        "description": "Avengers: Doomsday reviews are live and it's looking like a disastrous revival for Marvel Studios, with a series-low Rotten Tomatoes score.",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score/",
+        "date": "2026-12-15",
+        "is_translated": true
+      },
+      {
+        "title": "Professor Layton and the New World of Steam Review: A Baffling, Illogical Mess",
+        "platform": "Polygon",
+        "type": "review",
+        "description": "Professor Layton and the New World of Steam delivers reliably fun puzzles, but its confounding story is hard to ignore.",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.polygon.com/professor-layton-and-the-new-world-of-steam-review/",
+        "date": "2026-12-15",
+        "is_translated": true
+      },
+      {
         "title": "高評価“中二病の深層心理”推理ゲーム『さとり中二病相談室 -第二現実の翻訳者-』正式リリース。イタさの裏には「本音」が隠れる、共感型ミステリー",
         "platform": "AUTOMATON",
         "type": "review",
@@ -177,19 +191,6 @@
         "discount": "",
         "deadline": "",
         "url": "https://www.pcgamer.com/games/mass-effect/mass-effect-actor-mark-meer-hasnt-finished-the-series-because-he-left-his-saves-at-bioware-i-will-do-a-complete-trilogy-playthrough-when-i-have-300-hours-to-spare/",
-        "date": "2026-12-14",
-        "is_translated": true
-      },
-      {
-        "title": "Swen Vincke sniffs lizard semen and throws his dev team into a cauldron to announce Larian will reveal Divinity gameplay at PAX East",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "\"Over an hour\" of gameplay coming in August.",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/games/rpg/swen-vinke-sniffs-lizard-semen-and-throws-his-dev-team-into-a-cauldron-to-announce-larian-will-reveal-divinity-gameplay-at-pax-east/",
         "date": "2026-12-14",
         "is_translated": true
       },
@@ -446,5 +447,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-15T18:57:59.299981"
+  "last_updated": "2026-12-16T05:26:43.180211"
 }

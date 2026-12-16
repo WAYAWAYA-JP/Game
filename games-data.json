@@ -91,6 +91,19 @@
         "is_translated": false
       },
       {
+        "title": "\"No live service\": After years of hubristic decisions, Splitgate's devs will be keeping their next game small",
+        "platform": "Rock Paper Shotgun",
+        "type": "review",
+        "description": "Ah, Splitgate. I remember the buzz when it started picking up steam a few years ago, a natural momentum propelling it from \"really good game you should be playing,\" to \"really good game everyone's p",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.rockpapershotgun.com/no-live-service-after-years-of-hubristic-decisions-splitgates-devs-will-be-keeping-their-next-game-small",
+        "date": "2026-12-16",
+        "is_translated": true
+      },
+      {
         "title": "Subnautica 2 creative director reveals he had a contingency plan for its story if the early access launch went badly: 'If someone told me I had to end the game in 6 months, here's what I would do'",
         "platform": "PC Gamer",
         "type": "review",
@@ -169,19 +182,6 @@
         "is_translated": true
       },
       {
-        "title": "高評価“中二病の深層心理”推理ゲーム『さとり中二病相談室 -第二現実の翻訳者-』正式リリース。イタさの裏には「本音」が隠れる、共感型ミステリー",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "ファインは12月15日、『さとり中二病相談室 -第二現実の翻訳者-』を正式リリースした。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261214-484963/",
-        "date": "2026-12-14",
-        "is_translated": false
-      },
-      {
         "title": "Mass Effect actor Mark Meer hasn't finished the series because he left his saves at BioWare: 'I will do a complete trilogy playthrough when I have 300 hours to spare'",
         "platform": "PC Gamer",
         "type": "review",
@@ -218,19 +218,6 @@
         "deadline": "",
         "url": "https://www.rockpapershotgun.com/there-may-be-eldritch-tentacles-hunting-my-train-but-i-dont-want-to-stop-talking-to-dreadline-expresss-characters-with-playing-cards",
         "date": "2026-12-13",
-        "is_translated": true
-      },
-      {
-        "title": "What are we all playing this weekend?",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "With Christmas barreling towards us like a loose bear wearing a festive hat, this weekend is one to curl up in a ball and play dead. By which I of course mean, stay in bed and hide from the extensive",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-412",
-        "date": "2026-12-12",
         "is_translated": true
       }
     ],
@@ -447,5 +434,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-16T05:26:43.180211"
+  "last_updated": "2026-12-16T11:24:34.769545"
 }

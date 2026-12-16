@@ -16,6 +16,18 @@
     ],
     "bundle": [
       {
+        "title": "Automated Triumph: Auto Battlers Bundle",
+        "platform": "Humble Bundle",
+        "type": "bundle",
+        "description": "Humble BundleでAutomated Triumph: Auto Battlers Bundleが登場！複数のゲームがセットになった特別価格。期間限定のお得なバンドルです。",
+        "price": "お得価格",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "期間限定",
+        "url": "https://www.humblebundle.com/bundles",
+        "date": "2026-12-16"
+      },
+      {
         "title": "Full Throttle Racing Bundle",
         "platform": "Humble Bundle",
         "type": "bundle",
@@ -91,6 +103,32 @@
         "is_translated": false
       },
       {
+        "title": "Crusader Kings 3 update rewrites Silk & Silver events that the game's director used AI to slap together, but it'll take more than that to earn back my trust",
+        "platform": "Rock Paper Shotgun",
+        "type": "review",
+        "description": "I played Crusader Kings 3's merchant-themed Silk & Silver expansion prior to release for some impressions. I had a nice time doing so, as I did with previous Pope-themed DLC By God Alone. Then, game",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.rockpapershotgun.com/crusader-kings-3-update-rewrites-silk-silver-events-that-the-games-director-used-ai-to-slap-together-but-itll-take-more-than-that-to-earn-back-my-trust",
+        "date": "2026-12-16",
+        "is_translated": true
+      },
+      {
+        "title": "Following a big 1.0 launch, Grinding Gear are tweaking Path of Exile 2's flawed Shadow and Duelist classes and rebalancing the oddball Conqueror's League strategy mode",
+        "platform": "Rock Paper Shotgun",
+        "type": "review",
+        "description": "It's been less than a week since Path of Exile 2 launched out of early access and into 1.0, and by most measures it seems to be doing pretty alright for itself. However, there's clearly enough peopl",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.rockpapershotgun.com/following-a-big-10-launch-grinding-gear-are-tweaking-path-of-exile-2s-flawed-shadow-and-duelist-classes-and-rebalancing-the-oddball-conquerors-league-strategy-mode",
+        "date": "2026-12-16",
+        "is_translated": true
+      },
+      {
         "title": "\"No live service\": After years of hubristic decisions, Splitgate's devs will be keeping their next game small",
         "platform": "Rock Paper Shotgun",
         "type": "review",
@@ -153,71 +191,6 @@
         "deadline": "",
         "url": "https://www.rockpapershotgun.com/roman-sands-rebuild-is-the-only-game-i-played-in-2026-that-felt-like-it-genuinely-wanted-out",
         "date": "2026-12-15",
-        "is_translated": true
-      },
-      {
-        "title": "Avengers: Doomsday Reviews Are Officially In — and They're Not Pretty",
-        "platform": "Polygon",
-        "type": "review",
-        "description": "Avengers: Doomsday reviews are live and it's looking like a disastrous revival for Marvel Studios, with a series-low Rotten Tomatoes score.",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score/",
-        "date": "2026-12-15",
-        "is_translated": true
-      },
-      {
-        "title": "Professor Layton and the New World of Steam Review: A Baffling, Illogical Mess",
-        "platform": "Polygon",
-        "type": "review",
-        "description": "Professor Layton and the New World of Steam delivers reliably fun puzzles, but its confounding story is hard to ignore.",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.polygon.com/professor-layton-and-the-new-world-of-steam-review/",
-        "date": "2026-12-15",
-        "is_translated": true
-      },
-      {
-        "title": "Mass Effect actor Mark Meer hasn't finished the series because he left his saves at BioWare: 'I will do a complete trilogy playthrough when I have 300 hours to spare'",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "Meer also hasn't experienced the DLC because he 'didn't have those' when he first played the games.",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/games/mass-effect/mass-effect-actor-mark-meer-hasnt-finished-the-series-because-he-left-his-saves-at-bioware-i-will-do-a-complete-trilogy-playthrough-when-i-have-300-hours-to-spare/",
-        "date": "2026-12-14",
-        "is_translated": true
-      },
-      {
-        "title": "\"We're not saying our games are Hollywood games\": Witcher 4 devs CD Projekt say their celeb casting tends to be about doing \"larger-than-life\" characters justice",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "Now that I think about it, CD Projekt Red arguably missed a trick the other day by not declaring that Lady Gaga was playing the Hoff in The Witcher 4 and refusing to elaborate before skipping off sta",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/were-not-saying-our-games-are-hollywood-games-witcher-4-devs-cd-projekt-say-their-celeb-casting-tends-to-be-about-doing-larger-than-life-characters-justice",
-        "date": "2026-12-14",
-        "is_translated": true
-      },
-      {
-        "title": "There may be eldritch tentacles hunting my train, but I don't want to stop talking to Dreadline Express's characters with playing cards",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "What's that chuff chuff chuff sound? It's hard to tell at this distance, but could it be the steam train from the Polar Express? Is affable international treasure Tom Hanks coming to a stop at Adven",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/there-may-be-eldritch-tentacles-hunting-my-train-but-i-dont-want-to-stop-talking-to-dreadline-expresss-characters-with-playing-cards",
-        "date": "2026-12-13",
         "is_translated": true
       }
     ],
@@ -434,5 +407,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-16T11:24:34.769545"
+  "last_updated": "2026-12-16T20:38:02.733093"
 }

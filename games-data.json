@@ -11,7 +11,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-16"
+        "date": "2026-12-17"
       }
     ],
     "bundle": [
@@ -25,7 +25,7 @@
         "discount": "",
         "deadline": "期間限定",
         "url": "https://www.humblebundle.com/bundles",
-        "date": "2026-12-16"
+        "date": "2026-12-17"
       },
       {
         "title": "Full Throttle Racing Bundle",
@@ -90,16 +90,16 @@
     ],
     "review": [
       {
-        "title": "Skyrim/Oblivion系オープンワールドRPG“Tainted Grail”の始まりと終わりを描く最終作「Tainted Grail: A King Foretold」がアナウンス、発売は2027年春",
-        "platform": "doope!",
+        "title": "最大4人協力・動物戦士ローグライクアクション『13Z -十三座戦記-』PS5向け体験版配信開始。ファイルーズあいさん・斉藤壮馬さん出演、“十三番目の干支”を目指す試練",
+        "platform": "AUTOMATON",
         "type": "review",
-        "description": "アーサー王伝説にインスパイアされたSkyrim/Oblivion系のダークファンタジーオープンワールRPGとして、昨年5月に正式リリースを果たし、非常に高い評価を獲得したQuestlineの「Tainted Grail: […]",
+        "description": "クラウディッドレパードエンタテインメントは12月17日、Mixed Realmsが手がけるローグライク・アクションゲーム『13Z -十三座戦記-』のPS5向け体験版を配信した。",
         "price": "",
         "originalPrice": "",
         "discount": "",
         "deadline": "",
-        "url": "https://doope.jp/2026/12173875.html",
-        "date": "2026-12-16",
+        "url": "https://automaton-media.com/articles/newsjp/20261217-485507/",
+        "date": "2026-12-17",
         "is_translated": false
       },
       {
@@ -151,19 +151,6 @@
         "discount": "",
         "deadline": "",
         "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2-creative-director-reveals-he-had-a-contingency-plan-for-its-story-if-the-early-access-launch-went-badly-if-someone-told-me-i-had-to-end-the-game-in-6-months-heres-what-i-would-do/",
-        "date": "2026-12-15",
-        "is_translated": true
-      },
-      {
-        "title": "Total War: Warhammer 40k gives us our first look at the Aeldari and Orks going toe-to-toe, including Ghazghkull Thraka",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "This is the first time we've seen the Ghazghkull.",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/games/strategy/total-war-warhammer-40k-gives-us-our-first-look-at-the-aeldari-and-orks-going-toe-to-toe-including-ghazghkull-thraka/",
         "date": "2026-12-15",
         "is_translated": true
       },
@@ -407,5 +394,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-16T20:38:02.733093"
+  "last_updated": "2026-12-17T05:07:37.111527"
 }

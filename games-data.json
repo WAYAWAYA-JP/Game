@@ -2,10 +2,10 @@
   "pc": {
     "free": [
       {
-        "title": "Skull and Bones Deluxe Edition - Epic Games 無料配布中",
+        "title": "My Time at Sandrock - Epic Games 無料配布中",
         "platform": "Epic Games",
         "type": "free",
-        "description": "Skull and Bones Deluxe Edition",
+        "description": "My Time at Sandrock",
         "price": "無料",
         "originalPrice": "¥0",
         "discount": "100% OFF",
@@ -90,6 +90,32 @@
     ],
     "review": [
       {
+        "title": "『Fate/EXTRA Record』体験版8時間プレイ感想。シナリオもバトルも大胆に作り変え、原作の軸は据えつつ大変化した「ほとんど新作」なフルリメイク",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "今回、筆者は本日12月18日配信の体験版を一足先にプレイする機会を得た。体験版ではゲーム開始から聖杯戦争の1回戦終了までの約8時間ほどをプレイでき、セーブデータは製品版へと引き継げる。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/reportjp/fate-20261218-485757/",
+        "date": "2026-12-17",
+        "is_translated": false
+      },
+      {
+        "title": "2人協力ホラー『リアニマル』最近のレビューが「圧倒的に好評」に急上昇。新大型DLCも配信、今度は異形の会社員ひしめく廃墟ビルへ",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "THQ Nordicが販売する『REANIMAL（リアニマル）』が、発売から約10か月を経てさらに評価を高めている。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261217-485624/",
+        "date": "2026-12-17",
+        "is_translated": false
+      },
+      {
         "title": "最大4人協力・動物戦士ローグライクアクション『13Z -十三座戦記-』PS5向け体験版配信開始。ファイルーズあいさん・斉藤壮馬さん出演、“十三番目の干支”を目指す試練",
         "platform": "AUTOMATON",
         "type": "review",
@@ -101,6 +127,19 @@
         "url": "https://automaton-media.com/articles/newsjp/20261217-485507/",
         "date": "2026-12-17",
         "is_translated": false
+      },
+      {
+        "title": "Hinterland just released the first gameplay footage of The Long Dark 2, and building a fire looks so complicated that I'm definitely going to freeze to death",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "It's a bit chilly outside in Hinterland's survival sequel.",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/games/survival-crafting/hinterland-just-released-the-first-gameplay-footage-of-the-long-dark-2-and-building-a-fire-looks-so-complicated-that-im-definitely-going-to-freeze-to-death/",
+        "date": "2026-12-17",
+        "is_translated": true
       },
       {
         "title": "Crusader Kings 3 update rewrites Silk & Silver events that the game's director used AI to slap together, but it'll take more than that to earn back my trust",
@@ -142,19 +181,6 @@
         "is_translated": true
       },
       {
-        "title": "Subnautica 2 creative director reveals he had a contingency plan for its story if the early access launch went badly: 'If someone told me I had to end the game in 6 months, here's what I would do'",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "\"I always keep the A, B, C version of a battle plan.\"",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2-creative-director-reveals-he-had-a-contingency-plan-for-its-story-if-the-early-access-launch-went-badly-if-someone-told-me-i-had-to-end-the-game-in-6-months-heres-what-i-would-do/",
-        "date": "2026-12-15",
-        "is_translated": true
-      },
-      {
         "title": "Vampire Survivors is getting its Final Update in February, 2027, a cheekily named Terraria collab DLC that I'm angry at for lying to me",
         "platform": "Rock Paper Shotgun",
         "type": "review",
@@ -164,19 +190,6 @@
         "discount": "",
         "deadline": "",
         "url": "https://www.rockpapershotgun.com/vampire-survivors-is-getting-its-final-update-in-february-2027-a-cheekily-named-terraria-collab-dlc-that-im-angry-at-for-lying-to-me",
-        "date": "2026-12-15",
-        "is_translated": true
-      },
-      {
-        "title": "Roman Sands RE:Build is the only game I played in 2026 that felt like it genuinely wanted out",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "CONGRATULATIONS! You opened the advent calendar door. +1000 XP! Festive multiplier 1.3X! UNLOCKED: Santa's Beard – Santa's Gall Bladder – Santa's Hatchet. New Personal Best. Now, watch a",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/roman-sands-rebuild-is-the-only-game-i-played-in-2026-that-felt-like-it-genuinely-wanted-out",
         "date": "2026-12-15",
         "is_translated": true
       }
@@ -394,5 +407,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-17T05:07:37.111527"
+  "last_updated": "2026-12-17T17:28:10.938460"
 }

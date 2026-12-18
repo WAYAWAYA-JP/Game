@@ -2,10 +2,10 @@
   "pc": {
     "free": [
       {
-        "title": "My Time at Sandrock - Epic Games 無料配布中",
+        "title": "PlateUp! - Epic Games 無料配布中",
         "platform": "Epic Games",
         "type": "free",
-        "description": "My Time at Sandrock",
+        "description": "PlateUp!",
         "price": "無料",
         "originalPrice": "¥0",
         "discount": "100% OFF",
@@ -128,6 +128,19 @@
         "is_translated": false
       },
       {
+        "title": "Io-InteractiveとAmazon MGM Studiosが「007 First Light」の続編開発を正式アナウンス",
+        "platform": "doope!",
+        "type": "review",
+        "description": "今年5月のローンチを経て高い評価を獲得し、先日累計500万本販売突破が報じられたIo-Interactiveの新たな傑作「007 First Light」ですが、ジェームズ・ボンドの誕生を描いた野心作の動向に注目が集まる […]",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12174016.html",
+        "date": "2026-12-18",
+        "is_translated": false
+      },
+      {
         "title": "『Fate/EXTRA Record』体験版8時間プレイ感想。シナリオもバトルも大胆に作り変え、原作の軸は据えつつ大変化した「ほとんど新作」なフルリメイク",
         "platform": "AUTOMATON",
         "type": "review",
@@ -203,19 +216,6 @@
         "deadline": "",
         "url": "https://www.rockpapershotgun.com/no-live-service-after-years-of-hubristic-decisions-splitgates-devs-will-be-keeping-their-next-game-small",
         "date": "2026-12-16",
-        "is_translated": true
-      },
-      {
-        "title": "Vampire Survivors is getting its Final Update in February, 2027, a cheekily named Terraria collab DLC that I'm angry at for lying to me",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "Progenitor of the bullet heaven Vampire Survivors is somehow celebrating its fifth anniversary since launching into early access later this week. There have been countless updates and scores of DLC",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/vampire-survivors-is-getting-its-final-update-in-february-2027-a-cheekily-named-terraria-collab-dlc-that-im-angry-at-for-lying-to-me",
-        "date": "2026-12-15",
         "is_translated": true
       }
     ],
@@ -432,5 +432,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-18T04:34:39.093734"
+  "last_updated": "2026-12-18T17:07:46.844348"
 }

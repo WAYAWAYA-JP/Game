@@ -11,10 +11,22 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       }
     ],
     "bundle": [
+      {
+        "title": "Beatdown Brigade Bundle",
+        "platform": "Humble Bundle",
+        "type": "bundle",
+        "description": "Humble BundleでBeatdown Brigade Bundleが登場！複数のゲームがセットになった特別価格。期間限定のお得なバンドルです。",
+        "price": "お得価格",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "期間限定",
+        "url": "https://www.humblebundle.com/bundles",
+        "date": "2026-12-18"
+      },
       {
         "title": "Automated Triumph: Auto Battlers Bundle",
         "platform": "Humble Bundle",
@@ -90,6 +102,32 @@
     ],
     "review": [
       {
+        "title": "探偵ミステリーアクションRPG『白銀の城』の世界は“フェティシズムの魔都”だった。肉感＋透け感＋最新技術によるフェチ展覧会、新たな好みと出会う「発見」の扉",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "『白銀の城』の先行プレイを通じて確認できた、「フェチ心をくすぐるこだわり」の数々を紹介していきたい。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/reportjp/20261218-485819/",
+        "date": "2026-12-18",
+        "is_translated": false
+      },
+      {
+        "title": "『ACE COMBAT 8: WINGS OF THEVE』無料体験版がいきなり配信開始。ミッション04まで遊べて、セーブデータも製品版に引き継ぎ可",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "バンダイナムコエンターテインメントは12月18日、『ACE COMBAT 8: WINGS OF THEVE』の体験版を配信した。プロローグからミッション04までの範囲がプレイ可能で、セーブデータの引き継ぎも可能となっている。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261218-485820/",
+        "date": "2026-12-18",
+        "is_translated": false
+      },
+      {
         "title": "『Fate/EXTRA Record』体験版8時間プレイ感想。シナリオもバトルも大胆に作り変え、原作の軸は据えつつ大変化した「ほとんど新作」なフルリメイク",
         "platform": "AUTOMATON",
         "type": "review",
@@ -112,19 +150,6 @@
         "discount": "",
         "deadline": "",
         "url": "https://automaton-media.com/articles/newsjp/20261217-485624/",
-        "date": "2026-12-17",
-        "is_translated": false
-      },
-      {
-        "title": "最大4人協力・動物戦士ローグライクアクション『13Z -十三座戦記-』PS5向け体験版配信開始。ファイルーズあいさん・斉藤壮馬さん出演、“十三番目の干支”を目指す試練",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "クラウディッドレパードエンタテインメントは12月17日、Mixed Realmsが手がけるローグライク・アクションゲーム『13Z -十三座戦記-』のPS5向け体験版を配信した。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261217-485507/",
         "date": "2026-12-17",
         "is_translated": false
       },
@@ -407,5 +432,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-17T17:28:10.938460"
+  "last_updated": "2026-12-18T04:34:39.093734"
 }

@@ -2,10 +2,10 @@
   "pc": {
     "free": [
       {
-        "title": "PlateUp! - Epic Games 無料配布中",
+        "title": "1000xRESIST - Epic Games 無料配布中",
         "platform": "Epic Games",
         "type": "free",
-        "description": "PlateUp!",
+        "description": "1000xRESIST",
         "price": "無料",
         "originalPrice": "¥0",
         "discount": "100% OFF",
@@ -102,6 +102,19 @@
     ],
     "review": [
       {
+        "title": "Steamの「実績」機能を生かして“ゲーム改善”につなげた開発者の報告が話題に。「体験版の離脱ポイント特定」など、プレイヤーの行動分析に活用",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "海外のとあるゲーム開発者が、体験版に実績を導入したことでプレイ状況を分析でき、ゲーム改善に役立ったと報告。注目を集めている。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261219-486120/",
+        "date": "2026-12-19",
+        "is_translated": false
+      },
+      {
         "title": "「チェスの駒」が戦う高評価ソウルライク『Stonemachia』アプデで日本語対応。協力プレイにも対応、天界を目指すパリィしまくり“盤外チェスバトル”",
         "platform": "AUTOMATON",
         "type": "review",
@@ -141,7 +154,20 @@
         "is_translated": false
       },
       {
-        "title": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
+        "title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "Redbeet Interactive invites players to explore The Deep early next year.",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
+        "date": "2026-12-19",
+        "is_translated": true
+      },
+      {
+        "title": "Dean Hall has a new submarine management game out, and a new games store to launch it on",
         "platform": "PC Gamer",
         "type": "review",
         "description": "Torpedia enters early access after almost nine years of development, on a games platform that's only a couple of months old.",
@@ -167,32 +193,6 @@
         "is_translated": false
       },
       {
-        "title": "『ACE COMBAT 8: WINGS OF THEVE』無料体験版がいきなり配信開始。ミッション04まで遊べて、セーブデータも製品版に引き継ぎ可",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "バンダイナムコエンターテインメントは12月18日、『ACE COMBAT 8: WINGS OF THEVE』の体験版を配信した。プロローグからミッション04までの範囲がプレイ可能で、セーブデータの引き継ぎも可能となっている。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261218-485820/",
-        "date": "2026-12-18",
-        "is_translated": false
-      },
-      {
-        "title": "Io-InteractiveとAmazon MGM Studiosが「007 First Light」の続編開発を正式アナウンス",
-        "platform": "doope!",
-        "type": "review",
-        "description": "今年5月のローンチを経て高い評価を獲得し、先日累計500万本販売突破が報じられたIo-Interactiveの新たな傑作「007 First Light」ですが、ジェームズ・ボンドの誕生を描いた野心作の動向に注目が集まる […]",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12174016.html",
-        "date": "2026-12-18",
-        "is_translated": false
-      },
-      {
         "title": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place",
         "platform": "PC Gamer",
         "type": "review",
@@ -203,32 +203,6 @@
         "deadline": "",
         "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
         "date": "2026-12-18",
-        "is_translated": true
-      },
-      {
-        "title": "『Fate/EXTRA Record』体験版8時間プレイ感想。シナリオもバトルも大胆に作り変え、原作の軸は据えつつ大変化した「ほとんど新作」なフルリメイク",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "今回、筆者は本日12月18日配信の体験版を一足先にプレイする機会を得た。体験版ではゲーム開始から聖杯戦争の1回戦終了までの約8時間ほどをプレイでき、セーブデータは製品版へと引き継げる。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/fate-20261218-485757/",
-        "date": "2026-12-17",
-        "is_translated": false
-      },
-      {
-        "title": "Hinterland just released the first gameplay footage of The Long Dark 2, and building a fire looks so complicated that I'm definitely going to freeze to death",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "It's a bit chilly outside in Hinterland's survival sequel.",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/games/survival-crafting/hinterland-just-released-the-first-gameplay-footage-of-the-long-dark-2-and-building-a-fire-looks-so-complicated-that-im-definitely-going-to-freeze-to-death/",
-        "date": "2026-12-17",
         "is_translated": true
       },
       {
@@ -471,5 +445,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-19T04:28:27.149887"
+  "last_updated": "2026-12-19T16:17:20.792840"
 }

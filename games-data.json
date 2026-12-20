@@ -11,7 +11,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-19"
+        "date": "2026-12-20"
       }
     ],
     "bundle": [
@@ -154,6 +154,19 @@
         "is_translated": false
       },
       {
+        "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "PC Gamerによるレビュー記事。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
+        "date": "2026-12-19",
+        "is_translated": true
+      },
+      {
         "title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
         "platform": "PC Gamer",
         "type": "review",
@@ -180,19 +193,6 @@
         "is_translated": true
       },
       {
-        "title": "探偵ミステリーアクションRPG『白銀の城』の世界は“フェティシズムの魔都”だった。肉感＋透け感＋最新技術によるフェチ展覧会、新たな好みと出会う「発見」の扉",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "『白銀の城』の先行プレイを通じて確認できた、「フェチ心をくすぐるこだわり」の数々を紹介していきたい。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/20261218-485819/",
-        "date": "2026-12-18",
-        "is_translated": false
-      },
-      {
         "title": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place",
         "platform": "PC Gamer",
         "type": "review",
@@ -203,32 +203,6 @@
         "deadline": "",
         "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
         "date": "2026-12-18",
-        "is_translated": true
-      },
-      {
-        "title": "Crusader Kings 3 update rewrites Silk & Silver events that the game's director used AI to slap together, but it'll take more than that to earn back my trust",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "I played Crusader Kings 3's merchant-themed Silk & Silver expansion prior to release for some impressions. I had a nice time doing so, as I did with previous Pope-themed DLC By God Alone. Then, game",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/crusader-kings-3-update-rewrites-silk-silver-events-that-the-games-director-used-ai-to-slap-together-but-itll-take-more-than-that-to-earn-back-my-trust",
-        "date": "2026-12-16",
-        "is_translated": true
-      },
-      {
-        "title": "Following a big 1.0 launch, Grinding Gear are tweaking Path of Exile 2's flawed Shadow and Duelist classes and rebalancing the oddball Conqueror's League strategy mode",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "It's been less than a week since Path of Exile 2 launched out of early access and into 1.0, and by most measures it seems to be doing pretty alright for itself. However, there's clearly enough peopl",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/following-a-big-10-launch-grinding-gear-are-tweaking-path-of-exile-2s-flawed-shadow-and-duelist-classes-and-rebalancing-the-oddball-conquerors-league-strategy-mode",
-        "date": "2026-12-16",
         "is_translated": true
       }
     ],
@@ -445,5 +419,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-19T16:17:20.792840"
+  "last_updated": "2026-12-20T04:10:28.162091"
 }

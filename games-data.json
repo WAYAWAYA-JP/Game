@@ -2,10 +2,10 @@
   "pc": {
     "free": [
       {
-        "title": "1000xRESIST - Epic Games 無料配布中",
+        "title": "Graveyard Keeper - Epic Games 無料配布中",
         "platform": "Epic Games",
         "type": "free",
-        "description": "1000xRESIST",
+        "description": "Graveyard Keeper",
         "price": "無料",
         "originalPrice": "¥0",
         "discount": "100% OFF",
@@ -419,5 +419,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-20T04:10:28.162091"
+  "last_updated": "2026-12-20T16:32:25.949303"
 }

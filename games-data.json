@@ -11,7 +11,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-20"
+        "date": "2026-12-21"
       }
     ],
     "bundle": [
@@ -102,6 +102,19 @@
     ],
     "review": [
       {
+        "title": "The Witcher review (2007)",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "Something slightly tedious this way comes",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
+        "date": "2026-12-20",
+        "is_translated": true
+      },
+      {
         "title": "Steamの「実績」機能を生かして“ゲーム改善”につなげた開発者の報告が話題に。「体験版の離脱ポイント特定」など、プレイヤーの行動分析に活用",
         "platform": "AUTOMATON",
         "type": "review",
@@ -137,19 +150,6 @@
         "discount": "",
         "deadline": "",
         "url": "https://doope.jp/2026/12174056.html",
-        "date": "2026-12-19",
-        "is_translated": false
-      },
-      {
-        "title": "カスタムロビーの機能拡張や新ドラゴンを導入する「Heroes of Might & Magic: Olden Era」の大型アップデートが配信",
-        "platform": "doope!",
-        "type": "review",
-        "description": "今年4月のローンチを経て、高い評価を獲得し、数々の改善と機能拡張が進められているUnfrozenの「Heroes of Might & Magic: Olden Era」（ヒーローズ・オブ・マイト・アンド・マジ […]",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12174007.html",
         "date": "2026-12-19",
         "is_translated": false
       },
@@ -419,5 +419,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-20T16:32:25.949303"
+  "last_updated": "2026-12-21T04:42:17.826766"
 }

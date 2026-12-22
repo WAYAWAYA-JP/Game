@@ -11,7 +11,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-21"
+        "date": "2026-12-22"
       }
     ],
     "bundle": [
@@ -102,6 +102,32 @@
     ],
     "review": [
       {
+        "title": "『アークナイツ：エンドフィールド』バージョン2.0先行プレイ感想。「辛さ」のあるストーリー、「理解しやすい」工業要素、「やり込みがいのある」新戦闘コンテンツ。自ら積み残した宿題に応える『エンドフィールド』新進化",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "サービス開始からまもなく1周年を迎えようとしている『アークナイツ：エンドフィールド』。過去最大のアップデートとなるバージョン2.0を先行してプレイする機会に恵まれたため、その模様をお届けしよう。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/reportjp/ake-20261222-486420/",
+        "date": "2026-12-22",
+        "is_translated": false
+      },
+      {
+        "title": "探偵パズル「The Roottrees are Dead」の販売が50万本を突破",
+        "platform": "doope!",
+        "type": "review",
+        "description": "昨年1月のローンチを経て高い評価を獲得し、LGBTQコンテンツアワード“GLAAD Media Awards”のビデオゲーム部門にも選出されたJeremy Johnston氏の探偵パズル「The Roottrees ar […]",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12174112.html",
+        "date": "2026-12-22",
+        "is_translated": false
+      },
+      {
         "title": "Logitech G Pro X3 Superstrike review",
         "platform": "PC Gamer",
         "type": "review",
@@ -167,19 +193,6 @@
         "is_translated": true
       },
       {
-        "title": "Ahsoka Season 2 Officially Gets New Extended Clip With Uncut Saber Battle",
-        "platform": "Polygon",
-        "type": "review",
-        "description": "Disney just dropped a first look at Ahsoka season 2 featuring an extended lightsaber duel.",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.polygon.com/ahsoka-season-2-first-look-lightsaber-battle/",
-        "date": "2026-12-21",
-        "is_translated": true
-      },
-      {
         "title": "The Witcher review (2007)",
         "platform": "PC Gamer",
         "type": "review",
@@ -191,19 +204,6 @@
         "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
         "date": "2026-12-20",
         "is_translated": true
-      },
-      {
-        "title": "Steamの「実績」機能を生かして“ゲーム改善”につなげた開発者の報告が話題に。「体験版の離脱ポイント特定」など、プレイヤーの行動分析に活用",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "海外のとあるゲーム開発者が、体験版に実績を導入したことでプレイ状況を分析でき、ゲーム改善に役立ったと報告。注目を集めている。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261219-486120/",
-        "date": "2026-12-19",
-        "is_translated": false
       }
     ],
     "sale": [
@@ -419,5 +419,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-21T20:37:53.318224"
+  "last_updated": "2026-12-22T05:59:06.975844"
 }

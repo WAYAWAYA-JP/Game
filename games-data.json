@@ -11,10 +11,22 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     ],
     "bundle": [
+      {
+        "title": "Outright Games x GameMill BIG Family Fun Bundle",
+        "platform": "Humble Bundle",
+        "type": "bundle",
+        "description": "Humble BundleでOutright Games x GameMill BIG Family Fun Bundleが登場！複数のゲームがセットになった特別価格。期間限定のお得なバンドルです。",
+        "price": "お得価格",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "期間限定",
+        "url": "https://www.humblebundle.com/bundles",
+        "date": "2026-12-23"
+      },
       {
         "title": "Beatdown Brigade Bundle",
         "platform": "Humble Bundle",
@@ -62,45 +74,22 @@
         "deadline": "期間限定",
         "url": "https://www.humblebundle.com/bundles",
         "date": "2026-12-11"
-      },
-      {
-        "title": "Outright Games x GameMill BIG Family Fun Bundle",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Humble BundleでOutright Games x GameMill BIG Family Fun Bundleが登場！複数のゲームがセットになった特別価格。期間限定のお得なバンドルです。",
-        "price": "お得価格",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "期間限定",
-        "url": "https://www.humblebundle.com/bundles",
-        "date": "2026-12-09"
-      },
-      {
-        "title": "Award Nomination Bundle 2026",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Humble BundleでAward Nomination Bundle 2026が登場！複数のゲームがセットになった特別価格。期間限定のお得なバンドルです。",
-        "price": "お得価格",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "期間限定",
-        "url": "https://www.humblebundle.com/bundles",
-        "date": "2026-12-08"
-      },
-      {
-        "title": "Wholesome Snack 2026: Showcase Bundle",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Humble BundleでWholesome Snack 2026: Showcase Bundleが登場！複数のゲームがセットになった特別価格。期間限定のお得なバンドルです。",
-        "price": "お得価格",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "期間限定",
-        "url": "https://www.humblebundle.com/bundles",
-        "date": "2026-12-07"
       }
     ],
     "review": [
+      {
+        "title": "『タスクバー＆ドラゴンズ』先行プレイ感想。PCの画面端で『パズドラ』のモンスターたちが奮闘、放っておけるのについ構いたくなる",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "設定次第ではPCのタスクバーに収まるほどの小さな画面で、おなじみのモンスターたちが勝手にダンジョンを攻略してくれる。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/reportjp/taskbar-dragons-20261223-486614/",
+        "date": "2026-12-23",
+        "is_translated": false
+      },
       {
         "title": "高評価クレーンゲーム×ローグライク『ダンジョンクロウラー』24時間限定で無料配布中、Epic Gamesストアにて。定価1460円のゲーム",
         "platform": "AUTOMATON",
@@ -141,17 +130,17 @@
         "is_translated": false
       },
       {
-        "title": "探偵パズル「The Roottrees are Dead」の販売が50万本を突破",
-        "platform": "doope!",
+        "title": "The 11 Best Video Game Hidden Gems of 2026",
+        "platform": "Polygon",
         "type": "review",
-        "description": "昨年1月のローンチを経て高い評価を獲得し、LGBTQコンテンツアワード“GLAAD Media Awards”のビデオゲーム部門にも選出されたJeremy Johnston氏の探偵パズル「The Roottrees ar […]",
+        "description": "2026 brought us a long list of deep cuts and hidden gems that will keep you playing catch-up well into 2027.",
         "price": "",
         "originalPrice": "",
         "discount": "",
         "deadline": "",
-        "url": "https://doope.jp/2026/12174112.html",
+        "url": "https://www.polygon.com/best-gaming-hidden-gems-2026/",
         "date": "2026-12-22",
-        "is_translated": false
+        "is_translated": true
       },
       {
         "title": "Logitech G Pro X3 Superstrike review",
@@ -163,19 +152,6 @@
         "discount": "",
         "deadline": "",
         "url": "https://www.pcgamer.com/hardware/gaming-mice/logitech-g-pro-x3-superstrike-review/",
-        "date": "2026-12-21",
-        "is_translated": true
-      },
-      {
-        "title": "Turns out 'StarCraft with words' is so good I've played it for 109 hours in one month",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "Crushing hordes of enemies with damaging diction like CUDDLES (11 pts) and REPUBLICANIZING (32 pts).",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/games/towers-of-babble-impressions-2026/",
         "date": "2026-12-21",
         "is_translated": true
       },
@@ -432,5 +408,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-22T18:32:06.578317"
+  "last_updated": "2026-12-23T05:19:34.990494"
 }

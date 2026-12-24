@@ -2,10 +2,10 @@
   "pc": {
     "free": [
       {
-        "title": "Fortune Seller - Epic Games 無料配布中",
+        "title": "Sea of Stars: Sunset Edition - Epic Games 無料配布中",
         "platform": "Epic Games",
         "type": "free",
-        "description": "Fortune Seller",
+        "description": "Sea of Stars: Sunset Edition",
         "price": "無料",
         "originalPrice": "¥0",
         "discount": "100% OFF",
@@ -78,6 +78,19 @@
     ],
     "review": [
       {
+        "title": "高評価ドット絵RPG『Sea of Stars』24時間限定で無料配布中、Epic Gamesストアにて。定価3380円の完全版がタダ",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "Epic Gamesストアにて12月25日、『Sea of Stars: Sunset Edition』の無料配布が開始された。配布期間は12月26日午前1時まで。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261225-487029/",
+        "date": "2026-12-24",
+        "is_translated": false
+      },
+      {
         "title": "『タスクバー＆ドラゴンズ』先行プレイ感想。PCの画面端で『パズドラ』のモンスターたちが奮闘、放っておけるのについ構いたくなる",
         "platform": "AUTOMATON",
         "type": "review",
@@ -102,19 +115,6 @@
         "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
         "date": "2026-12-23",
         "is_translated": true
-      },
-      {
-        "title": "高評価クレーンゲーム×ローグライク『ダンジョンクロウラー』24時間限定で無料配布中、Epic Gamesストアにて。定価1460円のゲーム",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "Epic Gamesストアにて12月23日、『ダンジョンクロウラー幸運ウサギと魔法の爪』の無料配布が開始された。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261223-486528/",
-        "date": "2026-12-22",
-        "is_translated": false
       },
       {
         "title": "Lo-fi train simulator Retro Rail: Japan! looks cosy, but really it's like playing curling with a 100-tonne rock",
@@ -369,5 +369,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-24T05:25:15.089937"
+  "last_updated": "2026-12-24T18:05:25.362714"
 }

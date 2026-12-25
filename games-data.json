@@ -11,7 +11,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-24"
+        "date": "2026-12-25"
       }
     ],
     "bundle": [
@@ -89,6 +89,19 @@
         "url": "https://automaton-media.com/articles/newsjp/20261225-487029/",
         "date": "2026-12-24",
         "is_translated": false
+      },
+      {
+        "title": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "A staggering achievement in the loot-driven genre that feels years ahead of its contemporaries.",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
+        "date": "2026-12-24",
+        "is_translated": true
       },
       {
         "title": "『タスクバー＆ドラゴンズ』先行プレイ感想。PCの画面端で『パズドラ』のモンスターたちが奮闘、放っておけるのについ構いたくなる",
@@ -369,5 +382,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-24T18:05:25.362714"
+  "last_updated": "2026-12-25T05:08:07.485105"
 }

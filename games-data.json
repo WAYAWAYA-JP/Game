@@ -2,10 +2,10 @@
   "pc": {
     "free": [
       {
-        "title": "DEATHLOOP - Epic Games 無料配布中",
+        "title": "UNBEATABLE - Epic Games 無料配布中",
         "platform": "Epic Games",
         "type": "free",
-        "description": "DEATHLOOP",
+        "description": "UNBEATABLE",
         "price": "無料",
         "originalPrice": "¥0",
         "discount": "100% OFF",
@@ -77,6 +77,45 @@
       }
     ],
     "review": [
+      {
+        "title": "The RPS Selection Box: Callum's bonus games of the year 2026",
+        "platform": "Rock Paper Shotgun",
+        "type": "review",
+        "description": "And so we reach the end of another year. I must say, it's not been my best in terms of gaming efficiency. I played all sorts for guides, and found myself finishing very little of what I'd pick up. La",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.rockpapershotgun.com/the-rps-selection-box-callum-bonus-games-of-the-year-2026",
+        "date": "2026-12-26",
+        "is_translated": true
+      },
+      {
+        "title": "What are we all playing this weekend?",
+        "platform": "Rock Paper Shotgun",
+        "type": "review",
+        "description": "Will the weather hold as a cold crisp day suitable for a long woodland walk followed by cups of tea and lashings of leftovers or will it be a downpour that forces a day of indoor activities, such as",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-414",
+        "date": "2026-12-26",
+        "is_translated": true
+      },
+      {
+        "title": "007 First Light Underwent A Major Late-Development Overhaul After Disappointing Feedback",
+        "platform": "Polygon",
+        "type": "review",
+        "description": "The social-focused gameplay sections of 007 First Light gave IO Interactive some trouble before launch",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.polygon.com/007-first-light-development-overhaul/",
+        "date": "2026-12-26",
+        "is_translated": true
+      },
       {
         "title": "SNKオールスターRPG『SNKクロスオーバー』は、コンテンツ何でもありで“もはやカオス”。京もテリーも舞もアテナも、1チームに詰め込んで戦闘・探索・デート",
         "platform": "AUTOMATON",
@@ -382,5 +421,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-26T05:06:15.598670"
+  "last_updated": "2026-12-26T17:10:19.956949"
 }

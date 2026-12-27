@@ -2,10 +2,10 @@
   "pc": {
     "free": [
       {
-        "title": "UNBEATABLE - Epic Games 無料配布中",
+        "title": "Monument Valley 3 - Epic Games 無料配布中",
         "platform": "Epic Games",
         "type": "free",
-        "description": "UNBEATABLE",
+        "description": "Monument Valley 3",
         "price": "無料",
         "originalPrice": "¥0",
         "discount": "100% OFF",
@@ -128,32 +128,6 @@
         "url": "https://automaton-media.com/articles/newsjp/snkco-20261225-486817/",
         "date": "2026-12-25",
         "is_translated": false
-      },
-      {
-        "title": "高評価ドット絵RPG『Sea of Stars』24時間限定で無料配布中、Epic Gamesストアにて。定価3380円の完全版がタダ",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "Epic Gamesストアにて12月25日、『Sea of Stars: Sunset Edition』の無料配布が開始された。配布期間は12月26日午前1時まで。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261225-487029/",
-        "date": "2026-12-24",
-        "is_translated": false
-      },
-      {
-        "title": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "A staggering achievement in the loot-driven genre that feels years ahead of its contemporaries.",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
-        "date": "2026-12-24",
-        "is_translated": true
       },
       {
         "title": "Lo-fi train simulator Retro Rail: Japan! looks cosy, but really it's like playing curling with a 100-tonne rock",
@@ -408,5 +382,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-27T04:54:56.357750"
+  "last_updated": "2026-12-27T17:39:22.286439"
 }

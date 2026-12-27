@@ -11,7 +11,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-26"
+        "date": "2026-12-27"
       }
     ],
     "bundle": [
@@ -78,6 +78,19 @@
     ],
     "review": [
       {
+        "title": "スタイリッシュ荒ぶりリズムゲーム『UNBEATABLE』24時間限定で無料配布中、Epic Gamesストアにて。定価3200円の高評価ゲーム",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "Epic Gamesストアにて12月27日、『UNBEATABLE』の無料配布が開始された。配布期間は12月28日午前1時まで。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261227-487324/",
+        "date": "2026-12-26",
+        "is_translated": false
+      },
+      {
         "title": "The RPS Selection Box: Callum's bonus games of the year 2026",
         "platform": "Rock Paper Shotgun",
         "type": "review",
@@ -100,19 +113,6 @@
         "discount": "",
         "deadline": "",
         "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-414",
-        "date": "2026-12-26",
-        "is_translated": true
-      },
-      {
-        "title": "007 First Light Underwent A Major Late-Development Overhaul After Disappointing Feedback",
-        "platform": "Polygon",
-        "type": "review",
-        "description": "The social-focused gameplay sections of 007 First Light gave IO Interactive some trouble before launch",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.polygon.com/007-first-light-development-overhaul/",
         "date": "2026-12-26",
         "is_translated": true
       },
@@ -153,19 +153,6 @@
         "deadline": "",
         "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
         "date": "2026-12-24",
-        "is_translated": true
-      },
-      {
-        "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "It had 87% positive user reviews, so it was probably one of the good ones.",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
-        "date": "2026-12-23",
         "is_translated": true
       },
       {
@@ -421,5 +408,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-26T17:10:19.956949"
+  "last_updated": "2026-12-27T04:54:56.357750"
 }

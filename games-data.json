@@ -2,10 +2,10 @@
   "pc": {
     "free": [
       {
-        "title": "Monument Valley 3 - Epic Games 無料配布中",
+        "title": "Alien: Isolation - Epic Games 無料配布中",
         "platform": "Epic Games",
         "type": "free",
-        "description": "Monument Valley 3",
+        "description": "Alien: Isolation",
         "price": "無料",
         "originalPrice": "¥0",
         "discount": "100% OFF",
@@ -78,6 +78,45 @@
     ],
     "review": [
       {
+        "title": "高知能エイリアンから逃げるホラー『エイリアン アイソレーション』24時間限定で無料配布中、Epic Gamesストアにて。定価3980円の高評価ゲーム",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "Epic Gamesストアにて12月29日、『Alien: Isolation（エイリアン アイソレーション）』の無料配布が開始された。配布期間は12月30日午前1時まで。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261229-487668/",
+        "date": "2026-12-28",
+        "is_translated": false
+      },
+      {
+        "title": "Live2Dのイベント「alive 2026」で、AUTOMATONがネットを飛び出し“リアル冊子”を配ってきた。最新技術にインディーゲーム、なぜかベイブレードも同居するお祭り",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "Live2D主催のオフラインイベント「alive 2026」イベントレポート。AUTOMATONも出店してきた。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/reportjp/alive2026-20261228-487463/",
+        "date": "2026-12-28",
+        "is_translated": false
+      },
+      {
+        "title": "Steamで今年「賛否両論」から大逆転したゲーム8選。怒涛のアプデで汚名返上、もはや“別物”になったゲームも",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "Steamにて評価が伸び悩んでいたところ、アップデートの結果、今年になって持ち直すことに成功したゲームを紹介したい。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/special-column/20261225-487198/",
+        "date": "2026-12-28",
+        "is_translated": false
+      },
+      {
         "title": "だまし絵パズル『モニュメントバレー3』24時間限定で無料配布中、Epic Gamesストアにて。定価1460円の高評価ゲーム",
         "platform": "AUTOMATON",
         "type": "review",
@@ -128,19 +167,6 @@
         "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-414",
         "date": "2026-12-26",
         "is_translated": true
-      },
-      {
-        "title": "SNKオールスターRPG『SNKクロスオーバー』は、コンテンツ何でもありで“もはやカオス”。京もテリーも舞もアテナも、1チームに詰め込んで戦闘・探索・デート",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "『SNKクロスオーバー』の先行プレイレポートをお届けする。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/snkco-20261225-486817/",
-        "date": "2026-12-25",
-        "is_translated": false
       },
       {
         "title": "Lo-fi train simulator Retro Rail: Japan! looks cosy, but really it's like playing curling with a 100-tonne rock",
@@ -395,5 +421,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-28T05:22:19.862078"
+  "last_updated": "2026-12-28T21:50:40.757032"
 }

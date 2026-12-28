@@ -11,7 +11,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-27"
+        "date": "2026-12-28"
       }
     ],
     "bundle": [
@@ -77,6 +77,19 @@
       }
     ],
     "review": [
+      {
+        "title": "だまし絵パズル『モニュメントバレー3』24時間限定で無料配布中、Epic Gamesストアにて。定価1460円の高評価ゲーム",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "Epic Gamesストアにて12月28日、『UNBEATABLE』の無料配布が開始された。配布期間は12月29日午前1時まで。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261228-487419/",
+        "date": "2026-12-27",
+        "is_translated": false
+      },
       {
         "title": "スタイリッシュ荒ぶりリズムゲーム『UNBEATABLE』24時間限定で無料配布中、Epic Gamesストアにて。定価3200円の高評価ゲーム",
         "platform": "AUTOMATON",
@@ -382,5 +395,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-27T17:39:22.286439"
+  "last_updated": "2026-12-28T05:22:19.862078"
 }

@@ -2,10 +2,10 @@
   "pc": {
     "free": [
       {
-        "title": "Alien: Isolation - Epic Games 無料配布中",
+        "title": "The Survivalists - Epic Games 無料配布中",
         "platform": "Epic Games",
         "type": "free",
-        "description": "Alien: Isolation",
+        "description": "The Survivalists",
         "price": "無料",
         "originalPrice": "¥0",
         "discount": "100% OFF",
@@ -91,15 +91,15 @@
         "is_translated": false
       },
       {
-        "title": "D&D’s 2026 Releases Review: The Promise and Problems of 5.5e’s New Era",
+        "title": "Review: Fox’s ‘Baywatch’ Reboot Is a Glorious Throwback to a Lost Era of Television",
         "platform": "Polygon",
         "type": "review",
-        "description": "2026 was a turning point for D&D's 5.5 edition, with a new release model and books highlighting both the game's strengths and issues.",
+        "description": "Stephen Amell leads Fox's Baywatch revival, an entertainingly cheesy procedural that finds charm in its simplicity and sincerity.",
         "price": "",
         "originalPrice": "",
         "discount": "",
         "deadline": "",
-        "url": "https://www.polygon.com/dnd-dungeons-dragons-2026-releases-review-new-era/",
+        "url": "https://www.polygon.com/baywatch-2027-fox-review-stephen-amell/",
         "date": "2026-12-29",
         "is_translated": true
       },
@@ -434,5 +434,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-29T06:26:54.594007"
+  "last_updated": "2026-12-29T19:24:55.007670"
 }

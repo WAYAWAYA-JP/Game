@@ -11,7 +11,7 @@
         "discount": "100% OFF",
         "deadline": "期間限定",
         "url": "https://store.epicgames.com/ja/free-games",
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       }
     ],
     "bundle": [
@@ -91,15 +91,15 @@
         "is_translated": false
       },
       {
-        "title": "Review: Fox’s ‘Baywatch’ Reboot Is a Glorious Throwback to a Lost Era of Television",
-        "platform": "Polygon",
+        "title": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
+        "platform": "PC Gamer",
         "type": "review",
-        "description": "Stephen Amell leads Fox's Baywatch revival, an entertainingly cheesy procedural that finds charm in its simplicity and sincerity.",
+        "description": "Patrick Gibson talks being Bond in videogame form.",
         "price": "",
         "originalPrice": "",
         "discount": "",
         "deadline": "",
-        "url": "https://www.polygon.com/baywatch-2027-fox-review-stephen-amell/",
+        "url": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
         "date": "2026-12-29",
         "is_translated": true
       },
@@ -434,5 +434,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-29T19:24:55.007670"
+  "last_updated": "2026-12-30T05:32:05.891989"
 }

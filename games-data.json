@@ -2,10 +2,10 @@
   "pc": {
     "free": [
       {
-        "title": "The Survivalists - Epic Games 無料配布中",
+        "title": "Another Crab's Treasure - Epic Games 無料配布中",
         "platform": "Epic Games",
         "type": "free",
-        "description": "The Survivalists",
+        "description": "Another Crab's Treasure",
         "price": "無料",
         "originalPrice": "¥0",
         "discount": "100% OFF",
@@ -15,6 +15,18 @@
       }
     ],
     "bundle": [
+      {
+        "title": "Automated Triumph: Auto Battlers Bundle",
+        "platform": "Humble Bundle",
+        "type": "bundle",
+        "description": "Humble BundleでAutomated Triumph: Auto Battlers Bundleが登場！複数のゲームがセットになった特別価格。期間限定のお得なバンドルです。",
+        "price": "お得価格",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "期間限定",
+        "url": "https://www.humblebundle.com/bundles",
+        "date": "2026-12-30"
+      },
       {
         "title": "Outright Games x GameMill BIG Family Fun Bundle",
         "platform": "Humble Bundle",
@@ -38,45 +50,22 @@
         "deadline": "期間限定",
         "url": "https://www.humblebundle.com/bundles",
         "date": "2026-12-18"
-      },
-      {
-        "title": "Automated Triumph: Auto Battlers Bundle",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Humble BundleでAutomated Triumph: Auto Battlers Bundleが登場！複数のゲームがセットになった特別価格。期間限定のお得なバンドルです。",
-        "price": "お得価格",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "期間限定",
-        "url": "https://www.humblebundle.com/bundles",
-        "date": "2026-12-17"
-      },
-      {
-        "title": "Full Throttle Racing Bundle",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Humble BundleでFull Throttle Racing Bundleが登場！複数のゲームがセットになった特別価格。期間限定のお得なバンドルです。",
-        "price": "お得価格",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "期間限定",
-        "url": "https://www.humblebundle.com/bundles",
-        "date": "2026-12-16"
-      },
-      {
-        "title": "Women-Led Games Grant Program Bundle",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Humble BundleでWomen-Led Games Grant Program Bundleが登場！複数のゲームがセットになった特別価格。期間限定のお得なバンドルです。",
-        "price": "お得価格",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "期間限定",
-        "url": "https://www.humblebundle.com/bundles",
-        "date": "2026-12-11"
       }
     ],
     "review": [
+      {
+        "title": "日本のSteamユーザー、英語圏よりも「じっくり遊んでからレビューしてる」との調査結果。投稿傾向から探る、“厳しめ評価”の理由",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "日本語レビューが辛口である理由について、研究では日英でレビュアー集団の構成そのものが異なっている可能性が検証されている。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261230-487797/",
+        "date": "2026-12-30",
+        "is_translated": false
+      },
       {
         "title": "新たなサイコホラー『叫魂JIAOHUN』先行プレイ感想。美しさは不穏さに、オリエンタルは不気味さに、ディテールで勝負する写実派ホラーゲーム",
         "platform": "AUTOMATON",
@@ -114,45 +103,6 @@
         "deadline": "",
         "url": "https://automaton-media.com/articles/newsjp/20261229-487668/",
         "date": "2026-12-28",
-        "is_translated": false
-      },
-      {
-        "title": "Live2Dのイベント「alive 2026」で、AUTOMATONがネットを飛び出し“リアル冊子”を配ってきた。最新技術にインディーゲーム、なぜかベイブレードも同居するお祭り",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "Live2D主催のオフラインイベント「alive 2026」イベントレポート。AUTOMATONも出店してきた。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/alive2026-20261228-487463/",
-        "date": "2026-12-28",
-        "is_translated": false
-      },
-      {
-        "title": "Steamで今年「賛否両論」から大逆転したゲーム8選。怒涛のアプデで汚名返上、もはや“別物”になったゲームも",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "Steamにて評価が伸び悩んでいたところ、アップデートの結果、今年になって持ち直すことに成功したゲームを紹介したい。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/special-column/20261225-487198/",
-        "date": "2026-12-28",
-        "is_translated": false
-      },
-      {
-        "title": "だまし絵パズル『モニュメントバレー3』24時間限定で無料配布中、Epic Gamesストアにて。定価1460円の高評価ゲーム",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "Epic Gamesストアにて12月28日、『UNBEATABLE』の無料配布が開始された。配布期間は12月29日午前1時まで。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261228-487419/",
-        "date": "2026-12-27",
         "is_translated": false
       },
       {
@@ -434,5 +384,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-30T05:32:05.891989"
+  "last_updated": "2026-12-30T18:53:21.098303"
 }

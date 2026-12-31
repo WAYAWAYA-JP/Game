@@ -2,10 +2,10 @@
   "pc": {
     "free": [
       {
-        "title": "Another Crab's Treasure - Epic Games 無料配布中",
+        "title": "PAYDAY 3 - Epic Games 無料配布中",
         "platform": "Epic Games",
         "type": "free",
-        "description": "Another Crab's Treasure",
+        "description": "PAYDAY 3",
         "price": "無料",
         "originalPrice": "¥0",
         "discount": "100% OFF",
@@ -384,5 +384,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-31T05:34:32.431320"
+  "last_updated": "2026-12-31T19:15:38.673677"
 }

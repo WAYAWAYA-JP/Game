@@ -54,19 +54,6 @@
     ],
     "review": [
       {
-        "title": "The Video Games We Played the Most in 2026",
-        "platform": "Polygon",
-        "type": "review",
-        "description": "They might not all be the newest games out there, but these are the ones we truly could not get enough of in 2026",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.polygon.com/most-played-video-games-2026-hours/",
-        "date": "2026-12-31",
-        "is_translated": true
-      },
-      {
         "title": "日本のSteamユーザー、英語圏よりも「じっくり遊んでからレビューしてる」との調査結果。投稿傾向から探る、“厳しめ評価”の理由",
         "platform": "AUTOMATON",
         "type": "review",
@@ -77,19 +64,6 @@
         "deadline": "",
         "url": "https://automaton-media.com/articles/newsjp/20261230-487797/",
         "date": "2026-12-30",
-        "is_translated": false
-      },
-      {
-        "title": "新たなサイコホラー『叫魂JIAOHUN』先行プレイ感想。美しさは不穏さに、オリエンタルは不気味さに、ディテールで勝負する写実派ホラーゲーム",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "『叫魂JIAOHUN』の試遊会に参加する機会に恵まれたため、そのプレイフィールをお伝えする。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/jiaohun-20261229-487688/",
-        "date": "2026-12-29",
         "is_translated": false
       },
       {
@@ -104,19 +78,6 @@
         "url": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
         "date": "2026-12-29",
         "is_translated": true
-      },
-      {
-        "title": "高知能エイリアンから逃げるホラー『エイリアン アイソレーション』24時間限定で無料配布中、Epic Gamesストアにて。定価3980円の高評価ゲーム",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "Epic Gamesストアにて12月29日、『Alien: Isolation（エイリアン アイソレーション）』の無料配布が開始された。配布期間は12月30日午前1時まで。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261229-487668/",
-        "date": "2026-12-28",
-        "is_translated": false
       },
       {
         "title": "The RPS Selection Box: Callum's bonus games of the year 2026",
@@ -397,5 +358,5 @@
       }
     ]
   },
-  "last_updated": "2027-01-01T05:55:19.814709"
+  "last_updated": "2027-01-01T19:15:21.737018"
 }
